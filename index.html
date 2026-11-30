@@ -1,0 +1,1456 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bala Time — коррекционно-развивающий центр в Косшы | Даму орталығы</title>
+<meta name="description" content="Bala Time — детский коррекционно-развивающий центр в Косшы (рядом с ЖК «Сиреневый сад»). Логопед, дефектолог, АФК, массаж, сенсорный массаж, занятия при ЗПРР, подготовка к школе. Индивидуальные и групповые занятия с 2021 года.">
+<meta name="theme-color" content="#16151c">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Bala Time — Даму орталығы | Центр развития в Косшы">
+<meta property="og:description" content="Коррекционно-развивающие занятия для детей: логопед, дефектолог, АФК, массаж, подготовка к школе. Запись через WhatsApp: +7 778 308 3367.">
+<meta property="og:locale" content="ru_RU">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "EducationalOrganization",
+  "name": "Bala Time — Даму орталығы",
+  "alternateName": "Бала Тайм",
+  "description": "Детский коррекционно-развивающий центр",
+  "foundingDate": "2021",
+  "telephone": "+77783083367",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Косшы",
+    "addressRegion": "Акмолинская область",
+    "addressCountry": "KZ",
+    "streetAddress": "рядом с ЖК «Сиреневый сад»"
+  },
+  "sameAs": ["https://www.instagram.com/bala.time.qosshy"]
+}
+</script>
+
+<style>
+/* =========================================================
+   1. ДИЗАЙН-ТОКЕНЫ
+   ========================================================= */
+:root{
+  /* базовые */
+  --ink:#0f0e13;
+  --graphite:#18171e;
+  --graphite-2:#22212a;
+  --graphite-3:#2e2c38;
+  --line-dark:rgba(255,255,255,.09);
+  --paper:#f5f3f9;
+  --paper-2:#ece8f4;
+  --white:#ffffff;
+  --text:#1b1a22;
+  --muted:#5d5a6b;
+  --muted-light:#b7b3c4;
+  --line:#e3dfec;
+
+  /* фирменные */
+  --plum:#2a1650;
+  --plum-2:#3a1f6e;
+  --violet:#7a3ce6;
+  --violet-2:#9a68f6;
+  --violet-soft:#efe7ff;
+  --pink:#e8336f;
+  --blue:#2569e0;
+  --green:#14a56b;
+  --yellow:#f5b50b;
+  --red:#e2373d;
+
+  /* градиенты */
+  --grad-brand:linear-gradient(135deg,#7a3ce6 0%,#a94be0 55%,#e8336f 100%);
+  --grad-dark:linear-gradient(160deg,#1c1a24 0%,#121117 60%,#1d1236 100%);
+
+  /* типографика */
+  --font-display:"Unbounded","Manrope",system-ui,sans-serif;
+  --font-body:"Manrope",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+
+  /* отступы и радиусы */
+  --container:1200px;
+  --gutter:clamp(16px,4vw,32px);
+  --section:clamp(72px,10vw,128px);
+  --r-sm:10px;
+  --r-md:16px;
+  --r-lg:24px;
+  --r-xl:32px;
+
+  --shadow-sm:0 2px 8px rgba(22,18,40,.06);
+  --shadow-md:0 12px 32px -12px rgba(36,22,80,.18);
+  --shadow-lg:0 30px 60px -20px rgba(36,22,80,.35);
+
+  --header-h:76px;
+  --ease:cubic-bezier(.22,.8,.26,1);
+}
+
+/* =========================================================
+   2. БАЗА
+   ========================================================= */
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{
+  margin:0;font-family:var(--font-body);font-size:17px;line-height:1.65;
+  color:var(--text);background:var(--white);
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3,h4{margin:0;font-family:var(--font-display);font-weight:700;line-height:1.15;letter-spacing:-.01em}
+p{margin:0}
+ul{margin:0;padding:0;list-style:none}
+svg.i{width:24px;height:24px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:16px;top:-60px;z-index:200;background:var(--violet);color:#fff;padding:10px 16px;border-radius:var(--r-sm);font-weight:700}
+.skip:focus{top:12px}
+:focus-visible{outline:3px solid var(--violet-2);outline-offset:3px;border-radius:6px}
+section[id]{scroll-margin-top:calc(var(--header-h) - 1px)}
+
+.container{width:100%;max-width:calc(var(--container) + var(--gutter)*2);margin:0 auto;padding:0 var(--gutter)}
+.section{padding:var(--section) 0}
+
+/* заголовки секций (по мотивам референса: крупная типографика + акцентная линия) */
+.eyebrow{
+  display:inline-flex;align-items:center;gap:12px;
+  font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--violet);
+}
+.eyebrow::before{content:"";width:28px;height:3px;border-radius:2px;background:var(--red)}
+.on-dark .eyebrow{color:var(--violet-2)}
+.h2{font-size:clamp(28px,4.2vw,48px);margin-top:16px;text-transform:uppercase;letter-spacing:-.015em}
+.h2 em{font-style:normal;background:var(--grad-brand);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:clamp(17px,1.6vw,19px);color:var(--muted);margin-top:20px;max-width:640px}
+.on-dark{color:#fff}
+.on-dark .lead{color:var(--muted-light)}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;margin-bottom:clamp(36px,5vw,56px)}
+.sec-head .lead{margin-top:0;max-width:440px}
+
+/* кнопки */
+.btn{
+  --bg:var(--violet);--fg:#fff;
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  min-height:52px;padding:14px 26px;border-radius:999px;border:2px solid transparent;
+  background:var(--bg);color:var(--fg);font-weight:800;font-size:16px;line-height:1.2;
+  cursor:pointer;text-align:center;
+  transition:transform .25s var(--ease),box-shadow .25s var(--ease),background-color .25s,border-color .25s,color .25s;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px -10px rgba(122,60,230,.6)}
+.btn:active{transform:translateY(0)}
+.btn .i{width:20px;height:20px}
+.btn-grad{background:var(--grad-brand);background-size:150% 150%;background-position:0 0}
+.btn-grad:hover{background-position:100% 100%}
+.btn-ghost{--bg:transparent;--fg:#fff;border-color:rgba(255,255,255,.28)}
+.btn-ghost:hover{border-color:#fff;box-shadow:none;background:rgba(255,255,255,.06)}
+.btn-outline{--bg:transparent;--fg:var(--violet);border-color:var(--violet)}
+.btn-outline:hover{--bg:var(--violet);--fg:#fff}
+.btn-wa{--bg:#1ea952}
+.btn-wa:hover{box-shadow:0 14px 30px -10px rgba(30,169,82,.6)}
+.btn-white{--bg:#fff;--fg:var(--plum)}
+.btn-white:hover{box-shadow:0 14px 30px -10px rgba(0,0,0,.45)}
+.btn-block{width:100%}
+
+/* =========================================================
+   3. ШАПКА
+   ========================================================= */
+.topbar{background:var(--ink);color:var(--muted-light);font-size:14px;border-bottom:1px solid var(--line-dark)}
+.topbar .container{display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:40px}
+.topbar a{display:inline-flex;align-items:center;gap:8px;transition:color .2s}
+.topbar a:hover{color:#fff}
+.topbar .i{width:16px;height:16px}
+.topbar-left,.topbar-right{display:flex;align-items:center;gap:22px}
+.topbar-phone{color:#fff;font-weight:800;letter-spacing:.02em}
+
+.header{
+  position:sticky;top:0;z-index:100;background:rgba(22,21,28,.92);
+  -webkit-backdrop-filter:saturate(160%) blur(14px);backdrop-filter:saturate(160%) blur(14px);
+  border-bottom:1px solid var(--line-dark);transition:box-shadow .3s,background .3s;
+}
+.header.scrolled{background:rgba(18,17,23,.97);box-shadow:0 10px 30px -15px rgba(0,0,0,.6)}
+.header .container{display:flex;align-items:center;justify-content:space-between;gap:20px;height:var(--header-h)}
+.brand{display:flex;align-items:center;gap:14px;flex:none}
+.brand-logo{
+  background:#fff;border-radius:14px;padding:4px 8px;height:56px;display:flex;align-items:center;
+  box-shadow:0 6px 16px -8px rgba(0,0,0,.6);transition:transform .3s var(--ease);
+}
+.brand:hover .brand-logo{transform:rotate(-2deg) scale(1.03)}
+.brand-logo img{height:48px;width:auto}
+.brand-text{display:flex;flex-direction:column;line-height:1.2;color:#fff}
+.brand-text b{font-family:var(--font-display);font-size:15px;font-weight:700;letter-spacing:.02em}
+.brand-text span{font-size:12.5px;color:var(--muted-light);font-weight:600}
+
+.nav{display:flex;align-items:center;gap:4px}
+.nav a{
+  position:relative;padding:10px 12px;color:#d9d6e3;font-weight:700;font-size:15px;border-radius:10px;white-space:nowrap;
+  transition:color .2s,background-color .2s;
+}
+.nav a::after{
+  content:"";position:absolute;left:12px;right:12px;bottom:3px;height:3px;border-radius:2px;
+  background:var(--grad-brand);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease);
+}
+.nav a:hover{color:#fff;background:rgba(255,255,255,.05)}
+.nav a.active{color:#fff}
+.nav a.active::after{transform:scaleX(1)}
+.header-cta{flex:none;min-height:46px;padding:10px 20px;font-size:15px;white-space:nowrap}
+
+.burger{
+  display:none;width:48px;height:48px;border-radius:12px;border:1px solid var(--line-dark);
+  background:rgba(255,255,255,.04);color:#fff;cursor:pointer;align-items:center;justify-content:center;
+}
+.burger .i{width:26px;height:26px}
+
+/* мобильное меню */
+.mnav{
+  position:fixed;inset:0;z-index:150;display:flex;justify-content:flex-end;
+  visibility:hidden;pointer-events:none;
+}
+.mnav-backdrop{position:absolute;inset:0;background:rgba(8,6,14,.6);opacity:0;transition:opacity .3s}
+.mnav-panel{
+  position:relative;width:min(380px,88vw);height:100%;background:var(--graphite);color:#fff;
+  padding:20px 24px calc(28px + env(safe-area-inset-bottom));display:flex;flex-direction:column;
+  transform:translateX(100%);transition:transform .35s var(--ease);overflow-y:auto;
+}
+.mnav.open{visibility:visible;pointer-events:auto}
+.mnav.open .mnav-backdrop{opacity:1}
+.mnav.open .mnav-panel{transform:none}
+.mnav-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}
+.mnav-links a{
+  display:flex;justify-content:space-between;align-items:center;padding:16px 4px;
+  font-family:var(--font-display);font-size:19px;font-weight:600;border-bottom:1px solid var(--line-dark);
+}
+.mnav-links a .i{width:20px;height:20px;color:var(--violet-2)}
+.mnav-foot{margin-top:auto;padding-top:28px;display:grid;gap:12px}
+.mnav-social{display:flex;gap:10px;justify-content:center;margin-top:6px;color:var(--muted-light);font-size:14px;flex-wrap:wrap}
+.mnav-social a{display:inline-flex;align-items:center;gap:6px;padding:8px 10px}
+.mnav-social .i{width:18px;height:18px}
+
+/* =========================================================
+   4. HERO
+   ========================================================= */
+.hero{
+  position:relative;background:var(--grad-dark);color:#fff;overflow:hidden;
+  padding:clamp(48px,7vw,96px) 0 clamp(64px,8vw,110px);
+}
+.hero::before{
+  content:"";position:absolute;width:780px;height:780px;right:-220px;top:-260px;border-radius:50%;
+  background:radial-gradient(circle,rgba(122,60,230,.38),transparent 65%);pointer-events:none;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+  background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+  background-size:64px 64px;
+  -webkit-mask-image:linear-gradient(180deg,#000 0%,transparent 85%);mask-image:linear-gradient(180deg,#000 0%,transparent 85%);
+}
+.hero .container{position:relative;z-index:1;display:grid;grid-template-columns:1.08fr 1fr;gap:clamp(32px,5vw,72px);align-items:center}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:10px;padding:8px 16px 8px 8px;border-radius:999px;
+  background:rgba(255,255,255,.06);border:1px solid var(--line-dark);font-size:14px;font-weight:700;color:#e6e2f0;
+}
+.hero-badge span{background:var(--red);color:#fff;border-radius:999px;padding:3px 10px;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.hero h1{
+  font-size:clamp(30px,4.2vw,54px);line-height:1.1;margin-top:26px;text-transform:uppercase;letter-spacing:-.02em;
+}
+.hero h1 .accent{background:linear-gradient(90deg,#b28bff,#ff6b9d);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-sub{font-size:clamp(17px,1.6vw,19px);color:#c9c5d6;margin-top:24px;max-width:580px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+.hero-facts{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:clamp(20px,4vw,44px);margin-top:48px;padding-top:28px;border-top:1px solid var(--line-dark)}
+.hero-facts b{display:block;font-family:var(--font-display);font-size:clamp(22px,2.6vw,30px);font-weight:700}
+.hero-facts span{font-size:14px;color:var(--muted-light);line-height:1.4;display:block;margin-top:4px}
+
+/* визуал hero: фото-рамка + информационная плашка (как в референсе) */
+.hero-visual{position:relative}
+.photo{
+  position:relative;overflow:hidden;border-radius:var(--r-xl);background:#25222f;isolation:isolate;
+}
+.photo > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:2;opacity:0;transition:opacity .6s}
+.photo.has-img > img{opacity:1}
+.photo.has-img .art{visibility:hidden}
+
+.hero-photo{aspect-ratio:4/4.3;box-shadow:var(--shadow-lg)}
+.hero-photo .art{position:absolute;inset:0;background:
+  radial-gradient(circle at 70% 25%,rgba(154,104,246,.45),transparent 50%),
+  radial-gradient(circle at 20% 90%,rgba(232,51,111,.35),transparent 45%),
+  linear-gradient(160deg,#2b2540,#16141d);}
+.blk{position:absolute;border-radius:22%;box-shadow:inset 0 -10px 0 rgba(0,0,0,.14),inset 0 8px 0 rgba(255,255,255,.18),0 22px 40px -16px rgba(0,0,0,.6)}
+.blk.b1{width:26%;aspect-ratio:1;background:var(--pink);left:14%;bottom:12%;transform:rotate(-6deg)}
+.blk.b2{width:26%;aspect-ratio:1;background:var(--blue);left:42%;bottom:12%;transform:rotate(3deg)}
+.blk.b3{width:22%;aspect-ratio:1;background:var(--green);left:70%;bottom:14%;transform:rotate(-3deg)}
+.blk.b4{width:24%;aspect-ratio:1;background:var(--yellow);left:27%;bottom:39%;transform:rotate(8deg)}
+.blk.b5{width:24%;aspect-ratio:1;background:var(--violet-2);left:54%;bottom:38%;transform:rotate(-7deg)}
+.blk.b6{width:16%;aspect-ratio:1;background:#fff;border-radius:50%;left:44%;bottom:64%;box-shadow:0 18px 30px -12px rgba(0,0,0,.5)}
+.art .star{position:absolute;left:73%;top:14%;width:13%;color:var(--yellow);filter:drop-shadow(0 8px 14px rgba(0,0,0,.4))}
+.art .orbit{position:absolute;left:12%;right:12%;top:8%;height:60%;border:3px solid rgba(154,104,246,.55);border-bottom-color:transparent;border-left-color:transparent;border-radius:50%;transform:rotate(-20deg)}
+@media (prefers-reduced-motion:no-preference){
+  .blk{animation:float 7s ease-in-out infinite}
+  .blk.b2{animation-delay:-1.5s}.blk.b3{animation-delay:-3s}.blk.b4{animation-delay:-4.5s}.blk.b5{animation-delay:-2s}.blk.b6{animation-delay:-5s}
+}
+@keyframes float{0%,100%{translate:0 0}50%{translate:0 -10px}}
+
+.hero-card{
+  position:absolute;left:-28px;top:32px;z-index:3;width:min(270px,62%);
+  background:linear-gradient(160deg,rgba(122,60,230,.96),rgba(74,31,150,.96));
+  border-radius:var(--r-lg);padding:22px 22px 20px;box-shadow:0 30px 50px -20px rgba(30,10,70,.8);
+}
+.hero-card h3{font-size:18px;text-transform:uppercase;line-height:1.2}
+.hero-card dl{margin:16px 0 0;display:grid;gap:12px}
+.hero-card dt{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:#d8c8ff;font-weight:700}
+.hero-card dd{margin:2px 0 0;font-weight:700;font-size:15px;line-height:1.35}
+
+.hero-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px}
+.hero-strip a{
+  display:flex;flex-direction:column;gap:10px;padding:14px;border-radius:var(--r-md);
+  background:rgba(255,255,255,.05);border:1px solid var(--line-dark);font-size:13.5px;font-weight:700;line-height:1.25;
+  transition:background .25s,transform .25s var(--ease),border-color .25s;
+}
+.hero-strip a:hover{background:rgba(255,255,255,.1);transform:translateY(-3px);border-color:rgba(255,255,255,.2)}
+.hero-strip .ic{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;color:#fff}
+.hero-strip .ic .i{width:19px;height:19px}
+
+/* =========================================================
+   5. О ЦЕНТРЕ
+   ========================================================= */
+.about .container{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(40px,6vw,88px);align-items:start}
+.about-text > p{color:var(--muted);margin-top:18px}
+.about-text > p:first-of-type{margin-top:24px;color:var(--text);font-size:clamp(17px,1.5vw,19px);font-weight:600}
+.history{
+  margin-top:36px;display:flex;gap:24px;align-items:center;padding:26px 28px;border-radius:var(--r-lg);
+  background:var(--graphite);color:#fff;position:relative;overflow:hidden;
+}
+.history::after{content:"";position:absolute;right:-40px;top:-40px;width:160px;height:160px;border-radius:50%;background:radial-gradient(circle,rgba(122,60,230,.55),transparent 70%)}
+.history-year{font-family:var(--font-display);font-size:clamp(40px,5vw,56px);font-weight:800;line-height:1;background:linear-gradient(90deg,#b28bff,#ff6b9d);-webkit-background-clip:text;background-clip:text;color:transparent;flex:none}
+.history p{color:#d4d0df;font-size:15.5px;line-height:1.55;position:relative;z-index:1}
+.history p b{color:#fff;display:block;font-size:17px;margin-bottom:4px}
+
+.features{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.feature{
+  padding:26px;border-radius:var(--r-lg);background:var(--paper);border:1px solid transparent;
+  transition:transform .3s var(--ease),box-shadow .3s,border-color .3s,background .3s;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow-md);background:#fff;border-color:var(--line)}
+.feature:last-child{grid-column:1/-1;display:flex;gap:20px;align-items:flex-start}
+.feature .ic{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;color:#fff;margin-bottom:18px;flex:none}
+.feature:last-child .ic{margin-bottom:0}
+.feature h3{font-size:17px;font-weight:700;line-height:1.3}
+.feature p{color:var(--muted);font-size:15.5px;margin-top:8px;line-height:1.55}
+
+/* =========================================================
+   6. НАПРАВЛЕНИЯ
+   ========================================================= */
+.services{background:var(--paper)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.svc{
+  --c:var(--violet);
+  position:relative;display:flex;flex-direction:column;background:#fff;border-radius:var(--r-lg);
+  padding:30px 28px 26px;box-shadow:var(--shadow-sm);overflow:hidden;
+  transition:transform .35s var(--ease),box-shadow .35s var(--ease);
+}
+.svc::before{content:"";position:absolute;left:0;top:0;right:0;height:4px;background:var(--c);transform:scaleX(.18);transform-origin:left;transition:transform .45s var(--ease)}
+.svc:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.svc:hover::before{transform:scaleX(1)}
+.svc-top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:22px}
+.svc .ic{
+  width:64px;height:64px;border-radius:18px;display:grid;place-items:center;color:#fff;background:var(--c);
+  box-shadow:0 12px 22px -10px var(--c);transition:transform .35s var(--ease);
+}
+.svc:hover .ic{transform:rotate(-6deg) scale(1.06)}
+.svc .ic .i{width:30px;height:30px}
+.svc-num{font-family:var(--font-display);font-size:40px;font-weight:800;line-height:1;color:transparent;-webkit-text-stroke:1.5px #d9d3e6}
+.svc-tag{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--c)}
+.svc h3{font-size:clamp(19px,1.7vw,22px);margin-top:6px;line-height:1.2}
+.svc p{color:var(--muted);font-size:15.5px;margin-top:12px;line-height:1.6;flex:1}
+.svc-link{
+  margin-top:22px;align-self:flex-start;display:inline-flex;align-items:center;gap:8px;
+  font-weight:800;font-size:15px;color:var(--text);background:none;border:0;padding:6px 0;cursor:pointer;
+  border-bottom:2px solid var(--c);
+}
+.svc-link .i{width:18px;height:18px;transition:transform .25s var(--ease)}
+.svc-link:hover .i{transform:translateX(4px)}
+.svc.wide{grid-column:span 1}
+.svc-note{
+  margin-top:28px;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;
+  padding:22px 28px;border-radius:var(--r-lg);background:var(--plum);color:#fff;
+}
+.svc-note p{max-width:720px;color:#ddd3f5}
+.svc-note p b{color:#fff}
+
+/* =========================================================
+   7. КОМУ ПОДХОДЯТ
+   ========================================================= */
+.forwhom{background:var(--graphite);position:relative;overflow:hidden}
+.forwhom::before{content:"";position:absolute;left:-200px;bottom:-300px;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(122,60,230,.28),transparent 65%)}
+.forwhom .container{position:relative;display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(40px,6vw,80px);align-items:start}
+.fw-aside{position:sticky;top:calc(var(--header-h) + 32px)}
+.fw-aside .note{
+  margin-top:32px;padding:22px 24px;border-radius:var(--r-md);background:rgba(255,255,255,.05);border:1px solid var(--line-dark);
+  color:#cfcbdb;font-size:15.5px;line-height:1.6;display:flex;gap:14px;
+}
+.fw-aside .note .i{color:var(--violet-2);margin-top:2px}
+.fw-list{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fw-item{
+  display:flex;gap:16px;align-items:flex-start;padding:22px;border-radius:var(--r-md);
+  background:var(--graphite-2);border:1px solid var(--line-dark);color:#fff;
+  transition:border-color .3s,transform .3s var(--ease),background .3s;
+}
+.fw-item:hover{border-color:rgba(154,104,246,.55);transform:translateY(-3px);background:#282632}
+.fw-item .chk{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:rgba(154,104,246,.16);color:#c3a6ff;flex:none}
+.fw-item .chk .i{width:18px;height:18px;stroke-width:2.4}
+.fw-item b{display:block;font-size:16.5px;line-height:1.35}
+.fw-item span{display:block;color:var(--muted-light);font-size:14.5px;line-height:1.5;margin-top:6px}
+.fw-item:last-child{grid-column:1/-1}
+
+/* =========================================================
+   8. ПРИНЦИПЫ
+   ========================================================= */
+.principles-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line)}
+.principle{padding:36px 28px 8px 0;position:relative}
+.principle + .principle{padding-left:28px;border-left:1px solid var(--line)}
+.principle-num{font-family:var(--font-display);font-size:clamp(44px,5vw,64px);font-weight:800;line-height:1;background:var(--grad-brand);-webkit-background-clip:text;background-clip:text;color:transparent}
+.principle h3{font-size:18px;margin-top:22px;line-height:1.3}
+.principle p{color:var(--muted);font-size:15.5px;margin-top:12px;line-height:1.6}
+.principle::before{content:"";position:absolute;top:-1px;left:0;width:0;height:3px;background:var(--grad-brand);transition:width .6s var(--ease)}
+.principle + .principle::before{left:-1px}
+.principle:hover::before,.principle.in::before{width:64px}
+
+/* =========================================================
+   9. СПЕЦИАЛИСТЫ / РУКОВОДИТЕЛЬ
+   ========================================================= */
+.team{background:var(--paper)}
+.leader{
+  display:grid;grid-template-columns:380px 1fr;border-radius:var(--r-xl);overflow:hidden;
+  background:linear-gradient(135deg,var(--plum) 0%,#1a1030 100%);color:#fff;box-shadow:var(--shadow-lg);
+}
+.leader-photo{border-radius:0;min-height:440px;height:100%}
+.leader-photo .art{position:absolute;inset:0;display:grid;place-items:center;background:
+  radial-gradient(circle at 30% 20%,rgba(232,51,111,.55),transparent 55%),
+  radial-gradient(circle at 80% 85%,rgba(37,105,224,.5),transparent 50%),
+  linear-gradient(160deg,#5b2fb8,#2a1650)}
+.monogram{
+  width:180px;height:180px;border-radius:50%;display:grid;place-items:center;
+  background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.3);
+  font-family:var(--font-display);font-size:64px;font-weight:700;letter-spacing:.02em;
+  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+}
+.leader-body{padding:clamp(32px,5vw,60px);display:flex;flex-direction:column;justify-content:center}
+.leader-role{display:inline-flex;align-self:flex-start;padding:7px 14px;border-radius:999px;background:rgba(255,255,255,.1);font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#e3d6ff}
+.leader h3{font-size:clamp(30px,4vw,48px);margin-top:20px;text-transform:uppercase;line-height:1.05}
+.leader-pos{font-size:18px;color:#d8ccf5;margin-top:10px;font-weight:600}
+.leader-text{margin-top:24px;color:#cbc1e3;max-width:560px}
+.leader-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+
+.roles{margin-top:28px;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;padding:28px 32px;background:#fff;border-radius:var(--r-lg);box-shadow:var(--shadow-sm)}
+.roles h3{font-size:18px}
+.roles p{color:var(--muted);font-size:15.5px;margin-top:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chip{padding:8px 14px;border-radius:999px;background:var(--violet-soft);color:var(--plum-2);font-weight:700;font-size:14px}
+
+/* =========================================================
+   10. ПРАЙС
+   ========================================================= */
+.price-consult{
+  display:grid;grid-template-columns:1.4fr 1fr;border-radius:var(--r-xl);overflow:hidden;
+  background:var(--graphite);color:#fff;box-shadow:var(--shadow-md);
+}
+.pc-main{padding:clamp(28px,4vw,44px);display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;position:relative}
+.pc-main::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--grad-brand)}
+.pc-label{font-size:13px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--violet-2)}
+.pc-main h3{font-size:clamp(20px,2.4vw,28px);margin-top:10px}
+.pc-main .sub{color:var(--muted-light);margin-top:6px}
+.price-big{font-family:var(--font-display);font-weight:800;font-size:clamp(34px,4.2vw,52px);line-height:1;white-space:nowrap}
+.price-big small{font-size:.55em;font-weight:600;margin-left:4px;color:var(--muted-light)}
+.pc-free{padding:clamp(28px,4vw,44px);background:linear-gradient(135deg,#118a5a,#14a56b);display:flex;flex-direction:column;justify-content:center;gap:8px}
+.pc-free .pc-label{color:#c9f6df}
+.pc-free b{font-family:var(--font-display);font-size:clamp(26px,3vw,36px);font-weight:800;text-transform:uppercase}
+.pc-free span{color:#e2fbef;font-size:15.5px}
+
+.price-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:24px;margin-top:24px}
+.plan{background:#fff;border-radius:var(--r-xl);overflow:hidden;box-shadow:var(--shadow-sm);border:1px solid var(--line);display:flex;flex-direction:column}
+.plan-head{padding:28px 32px;color:#fff;display:flex;gap:16px;align-items:center}
+.plan-head .ic{width:52px;height:52px;border-radius:14px;background:rgba(255,255,255,.18);display:grid;place-items:center;flex:none}
+.plan-head h3{font-size:clamp(20px,2vw,24px);text-transform:uppercase}
+.plan-head p{color:rgba(255,255,255,.85);font-size:14.5px;margin-top:4px}
+.plan.group .plan-head{background:linear-gradient(135deg,#7a3ce6,#5326b3)}
+.plan.indiv .plan-head{background:linear-gradient(135deg,#e8336f,#a8268c)}
+.plan-rows{padding:8px 32px 16px;flex:1}
+.row{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0;border-bottom:1px dashed var(--line)}
+.row:last-child{border-bottom:0}
+.row-l b{display:block;font-size:17.5px;font-weight:800;line-height:1.3}
+.row-l span{display:block;color:var(--muted);font-size:14.5px;margin-top:3px}
+.row .badge{display:inline-block;margin-top:6px;padding:3px 10px;border-radius:999px;background:var(--violet-soft);color:var(--plum-2);font-size:13px;font-weight:800}
+.plan.indiv .badge{background:#fde6ee;color:#a0164b}
+.row-p{font-family:var(--font-display);font-weight:700;font-size:clamp(22px,2.4vw,30px);white-space:nowrap;line-height:1}
+.row-p small{font-size:.6em;font-weight:600;color:var(--muted);margin-left:3px}
+.plan-info{display:flex;gap:12px;margin-top:8px;padding:16px 18px;border-radius:var(--r-md);background:var(--violet-soft);color:var(--plum-2);font-size:15px;line-height:1.5;font-weight:600}
+.plan-info .i{width:20px;height:20px;margin-top:1px}
+.plan-foot{padding:0 32px 30px}
+
+.rules{
+  margin-top:24px;display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:start;
+  padding:clamp(24px,3.5vw,36px);border-radius:var(--r-xl);background:#fff5f5;border:2px solid #f3b9bb;
+}
+.rules .ic{width:56px;height:56px;border-radius:16px;background:var(--red);color:#fff;display:grid;place-items:center}
+.rules h3{font-size:clamp(18px,2vw,22px);text-transform:uppercase;color:#9b1c22}
+.rules-list{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+.rules-list li{display:flex;gap:10px;align-items:flex-start;padding:14px 16px;background:#fff;border-radius:var(--r-md);border:1px solid #f6d3d4;font-weight:700;font-size:16px;line-height:1.4;color:#3a1416}
+.rules-list li .i{color:var(--red);width:20px;height:20px;margin-top:2px;stroke-width:2.4}
+.rules-text{margin-top:16px;color:#5e2a2d;font-size:16px}
+.price-meta{margin-top:18px;color:var(--muted);font-size:14.5px;text-align:center}
+
+/* =========================================================
+   11. КОНТАКТЫ
+   ========================================================= */
+.contacts{background:var(--grad-dark);position:relative;overflow:hidden}
+.contacts::before{content:"";position:absolute;right:-260px;top:-200px;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(232,51,111,.2),transparent 65%)}
+.contacts .container{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,64px);align-items:start}
+.ccards{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:36px}
+.ccard{
+  display:flex;flex-direction:column;gap:14px;padding:22px;border-radius:var(--r-lg);
+  background:rgba(255,255,255,.05);border:1px solid var(--line-dark);color:#fff;
+  transition:transform .3s var(--ease),background .3s,border-color .3s;
+}
+a.ccard:hover{transform:translateY(-4px);background:rgba(255,255,255,.09);border-color:rgba(255,255,255,.22)}
+.ccard .ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;color:#fff}
+.ccard small{display:block;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted-light);font-weight:800}
+.ccard b{display:block;font-size:16.5px;line-height:1.35;margin-top:4px;word-break:break-word}
+.ccard .go{margin-top:auto;display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:800;color:#c3a6ff}
+.ccard .go .i{width:16px;height:16px}
+.ic-wa{background:#1ea952}
+.ic-ig{background:linear-gradient(45deg,#f9a825,#e8336f 50%,#7a3ce6)}
+.ic-pin{background:var(--blue)}
+
+.form-card{background:#fff;border-radius:var(--r-xl);padding:clamp(24px,4vw,40px);box-shadow:0 40px 80px -30px rgba(0,0,0,.6);color:var(--text)}
+.form-card h3{font-size:clamp(22px,2.4vw,28px);text-transform:uppercase}
+.form-card > p{color:var(--muted);margin-top:8px;font-size:15.5px}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
+.field{display:flex;flex-direction:column;gap:7px}
+.field.full{grid-column:1/-1}
+.field label{font-weight:800;font-size:14.5px}
+.field label .req{color:var(--red)}
+.field input,.field select,.field textarea{
+  width:100%;min-height:52px;padding:13px 16px;border-radius:var(--r-sm);border:1.5px solid #d8d3e3;background:#faf9fc;
+  font-size:16px;transition:border-color .2s,box-shadow .2s,background .2s;-webkit-appearance:none;appearance:none;
+}
+.field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%235d5a6b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:44px}
+.field textarea{min-height:110px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--violet);background:#fff;box-shadow:0 0 0 4px rgba(122,60,230,.15)}
+.field .err{display:none;color:#c0262c;font-size:13.5px;font-weight:700}
+.field.invalid input,.field.invalid select{border-color:#d33c42;background:#fff7f7}
+.field.invalid .err{display:block}
+.form-note{grid-column:1/-1;display:flex;gap:10px;color:var(--muted);font-size:13.5px;line-height:1.5}
+.form-note .i{width:18px;height:18px;color:var(--green);margin-top:1px}
+.form .btn{grid-column:1/-1}
+.form-ok{display:none;grid-column:1/-1;padding:14px 16px;border-radius:var(--r-sm);background:#e9f8f0;color:#0e6a43;font-weight:700;font-size:15px}
+.form-ok.show{display:block}
+
+/* =========================================================
+   12. ФУТЕР
+   ========================================================= */
+.footer{background:var(--ink);color:var(--muted-light);padding:72px 0 28px;font-size:15px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:40px}
+.footer .brand-logo{display:inline-flex;height:72px;padding:6px 10px}
+.footer .brand-logo img{height:60px}
+.footer-about p{margin-top:18px;line-height:1.6;max-width:340px}
+.footer-name{color:#fff;font-weight:800;font-size:16px;margin-top:18px;letter-spacing:.02em}
+.footer h4{color:#fff;font-size:14px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:18px}
+.footer li + li{margin-top:10px}
+.footer a{transition:color .2s}
+.footer a:hover{color:#fff}
+.footer-contacts a,.footer-contacts span{display:inline-flex;gap:10px;align-items:flex-start}
+.footer-contacts .i{width:18px;height:18px;margin-top:3px;color:var(--violet-2)}
+.socials{display:flex;gap:10px;margin-top:22px}
+.socials a{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(255,255,255,.06);color:#fff;transition:background .25s,transform .25s var(--ease)}
+.socials a:hover{background:var(--violet);transform:translateY(-3px)}
+.socials .i{width:20px;height:20px}
+.footer-bottom{margin-top:56px;padding-top:24px;border-top:1px solid var(--line-dark);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px}
+
+/* плавающая кнопка WhatsApp */
+.wa-float{
+  position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom));z-index:90;width:60px;height:60px;border-radius:50%;
+  background:#1ea952;color:#fff;display:grid;place-items:center;box-shadow:0 14px 30px -8px rgba(30,169,82,.7);
+  transform:scale(0);transition:transform .35s var(--ease);
+}
+.wa-float.show{transform:scale(1)}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float .i{width:30px;height:30px}
+
+/* =========================================================
+   13. АНИМАЦИИ ПОЯВЛЕНИЯ
+   ========================================================= */
+.js .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:var(--d,0s)}
+.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition-duration:.01ms!important}
+  .js .reveal{opacity:1;transform:none}
+}
+
+/* =========================================================
+   14. АДАПТИВНОСТЬ
+   ========================================================= */
+@media (max-width:1500px){
+  .brand-text{display:none}
+}
+@media (max-width:1180px){
+  .nav a{padding:10px 8px;font-size:14.5px}
+  .header-cta{padding:10px 16px;font-size:14px}
+}
+@media (max-width:1100px){
+  .nav,.header-cta{display:none}
+  .burger{display:inline-flex}
+  .brand-text{display:flex}
+}
+@media (max-width:1024px){
+  .hero .container{grid-template-columns:1fr}
+  .hero-visual{max-width:620px;width:100%;margin:0 auto}
+  .hero-card{left:16px;top:16px}
+  .about .container{grid-template-columns:1fr}
+  .svc-grid{grid-template-columns:1fr 1fr}
+  .forwhom .container{grid-template-columns:1fr}
+  .fw-aside{position:static}
+  .principles-grid{grid-template-columns:1fr 1fr}
+  .principle:nth-child(3){padding-left:0;border-left:0}
+  .principle:nth-child(n+3){border-top:1px solid var(--line);margin-top:20px}
+  .principle:nth-child(3)::before{left:0}
+  .leader{grid-template-columns:300px 1fr}
+  .price-grid{grid-template-columns:1fr}
+  .contacts .container{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  :root{--header-h:68px}
+  body{font-size:16px}
+  .topbar{display:none}
+  .brand-logo{height:50px;padding:3px 7px}
+  .brand-logo img{height:43px}
+  .hero-facts{grid-template-columns:1fr 1fr 1fr;gap:14px}
+  .hero-facts b{font-size:20px}
+  .hero-facts span{font-size:12.5px}
+  .hero-strip{grid-template-columns:1fr 1fr}
+  .hero-card{position:relative;left:auto;top:auto;width:auto;margin:-64px 14px 0;}
+  .hero-photo{aspect-ratio:4/3.4}
+  .features{grid-template-columns:1fr}
+  .feature:last-child{flex-direction:column}
+  .feature:last-child .ic{margin-bottom:0}
+  .svc-grid{grid-template-columns:1fr}
+  .fw-list{grid-template-columns:1fr}
+  .principles-grid{grid-template-columns:1fr}
+  .principle,.principle + .principle{padding:28px 0 8px;border-left:0;margin-top:0}
+  .principle + .principle{border-top:1px solid var(--line)}
+  .principle + .principle::before{left:0}
+  .leader{grid-template-columns:1fr}
+  .leader-photo{min-height:0;height:260px}
+  .monogram{width:130px;height:130px;font-size:46px}
+  .roles{grid-template-columns:1fr;padding:24px}
+  .price-consult{grid-template-columns:1fr}
+  .plan-head,.plan-rows,.plan-foot{padding-left:22px;padding-right:22px}
+  .plan-head h3{font-size:18px;overflow-wrap:anywhere}
+  .h2{overflow-wrap:break-word}
+  .rules{grid-template-columns:1fr}
+  .rules-list{grid-template-columns:1fr}
+  .ccards{grid-template-columns:1fr 1fr}
+  .form{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .history{flex-direction:column;align-items:flex-start;gap:12px}
+}
+@media (max-width:480px){
+  .hero-actions .btn{width:100%}
+  .hero-facts{grid-template-columns:1fr;gap:16px}
+  .hero-facts > div{display:flex;align-items:baseline;gap:12px}
+  .hero-facts span{margin-top:0;font-size:14px}
+  .ccards{grid-template-columns:1fr}
+  .row{flex-direction:column;align-items:flex-start;gap:10px}
+  .svc{padding:26px 22px 22px}
+  .brand-text b{font-size:14px}
+  .brand-text span{font-size:11.5px}
+}
+@media (max-width:360px){
+  .brand-text{display:none}
+  .plan-head h3{font-size:16px}
+  .plan-head{padding:22px 18px}
+}
+</style>
+</head>
+<body>
+
+<!-- ============ SVG-иконки ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-speech" viewBox="0 0 24 24"><path d="M4.5 4.5h15a1.5 1.5 0 0 1 1.5 1.5v9.5a1.5 1.5 0 0 1-1.5 1.5H11l-5 3.5V17H4.5A1.5 1.5 0 0 1 3 15.5V6a1.5 1.5 0 0 1 1.5-1.5z"/><path d="M7.5 9.5h9M7.5 12.5h5.5"/></symbol>
+    <symbol id="i-puzzle" viewBox="0 0 24 24"><path d="M4 8.5h3.5a2.25 2.25 0 1 1 4.5 0H15.5V12a2.25 2.25 0 1 1 0 4.5V20H12a2.25 2.25 0 1 0-4.5 0H4v-3.5a2.25 2.25 0 1 0 0-4.5z"/></symbol>
+    <symbol id="i-run" viewBox="0 0 24 24"><circle cx="14" cy="4.5" r="2"/><path d="M7 21l3.2-6.2 3.3 2.7V22"/><path d="M5.5 11.5 9 8.5h4.5l2.5 4 3 1"/><path d="m10.2 14.8 2.3-6.3"/></symbol>
+    <symbol id="i-hand" viewBox="0 0 24 24"><path d="M18 11V7.5a1.5 1.5 0 0 0-3 0V11"/><path d="M15 10V5.5a1.5 1.5 0 0 0-3 0V10"/><path d="M12 9.5V4a1.5 1.5 0 0 0-3 0v7"/><path d="M9 11V7.5a1.5 1.5 0 0 0-3 0V14l-1.3-1.5a1.6 1.6 0 0 0-2.4 2.1L6 19a7 7 0 0 0 5.5 2.5h1A6.5 6.5 0 0 0 19 15v-4a1.5 1.5 0 0 0-3 0"/></symbol>
+    <symbol id="i-sense" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="7.5" r=".9" fill="currentColor"/><circle cx="8" cy="10.5" r=".9" fill="currentColor"/><circle cx="16" cy="10.5" r=".9" fill="currentColor"/><circle cx="12" cy="12" r=".9" fill="currentColor"/><circle cx="9.5" cy="15.5" r=".9" fill="currentColor"/><circle cx="14.5" cy="15.5" r=".9" fill="currentColor"/></symbol>
+    <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M12 21v-8.5"/><path d="M12 12.5c0-4.5 3-7.5 8-7.5 0 4.5-3 7.5-8 7.5z"/><path d="M12 15c0-3.5-2.5-6-7-6 0 3.5 2.5 6 7 6z"/></symbol>
+    <symbol id="i-shapes" viewBox="0 0 24 24"><rect x="3" y="13" width="8" height="8" rx="1.8"/><circle cx="17" cy="17" r="4"/><path d="M12 3l4.6 7.5H7.4z"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.2l2.6 5.5 6 .8-4.4 4.1 1.1 6L12 16.7l-5.3 2.9 1.1-6-4.4-4.1 6-.8z"/></symbol>
+    <symbol id="i-school" viewBox="0 0 24 24"><path d="M6 10a6 6 0 0 1 12 0v9a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2z"/><path d="M10 4.3V3.5a2 2 0 0 1 4 0v.8"/><path d="M9 21v-4.5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1V21"/><path d="M6 12.5h12"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path d="M3.6 20.4l1.3-4.2a8.6 8.6 0 1 1 3.1 3z"/><path d="M9.2 8.2c-.4 0-.9.4-.9 1.3 0 2.6 3.4 6 6.2 6 .9 0 1.3-.6 1.3-1 0-.3-.1-.4-.4-.6l-1.5-.7c-.3-.1-.5 0-.7.2l-.5.6c-1-.4-2-1.4-2.5-2.5l.6-.5c.2-.2.3-.4.2-.7l-.7-1.6c-.1-.3-.3-.5-.6-.5z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21.5s-7-6.3-7-12a7 7 0 0 1 14 0c0 5.7-7 12-7 12z"/><circle cx="12" cy="9.5" r="2.6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3.5h3.3l1.6 4.3-2.2 1.4a11 11 0 0 0 7.1 7.1l1.4-2.2 4.3 1.6V19a2 2 0 0 1-2 2A16.5 16.5 0 0 1 3 5.5a2 2 0 0 1 2-2z"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.5 21a7.5 7.5 0 0 1 15 0"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18.5 20a6.5 6.5 0 0 0-2.8-5.3"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.5s-8.5-5-8.5-11A4.8 4.8 0 0 1 12 6.6a4.8 4.8 0 0 1 8.5 2.9c0 6-8.5 11-8.5 11z"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r=".9" fill="currentColor"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6z"/><path d="m8.8 12 2.2 2.2 4.3-4.4"/></symbol>
+    <symbol id="i-family" viewBox="0 0 24 24"><circle cx="7" cy="6" r="2.5"/><circle cx="17" cy="6" r="2.5"/><circle cx="12" cy="12.5" r="2"/><path d="M3 20v-4.5A3.5 3.5 0 0 1 6.5 12h1M21 20v-4.5a3.5 3.5 0 0 0-3.5-3.5h-1M8.5 21v-2.5a3.5 3.5 0 0 1 7 0V21"/></symbol>
+    <symbol id="i-steps" viewBox="0 0 24 24"><path d="M3 20h5v-5h5v-5h5V5h3"/><path d="M3 20h18"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3.5 21.5 20h-19z"/><path d="M12 10v4.5M12 17.3v.2"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.8v.2"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4.5" y="10.5" width="15" height="10.5" rx="2.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-12.4 7.6L3.5 21l1.4-5A8.5 8.5 0 1 1 21 12z"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#main">Перейти к содержанию</a>
+
+<!-- ============ ВЕРХНЯЯ ПОЛОСА ============ -->
+<div class="topbar">
+  <div class="container">
+    <div class="topbar-left">
+      <span style="display:inline-flex;align-items:center;gap:8px"><svg class="i"><use href="#i-pin"/></svg>Косшы, рядом с ЖК «Сиреневый сад»</span>
+    </div>
+    <div class="topbar-right">
+      <a href="https://www.instagram.com/bala.time.qosshy?avpt=ZzkyamplYTE2Ymcz" target="_blank" rel="noopener"><svg class="i"><use href="#i-ig"/></svg>@bala.time.qosshy</a>
+      <a class="topbar-phone" href="https://wa.me/77783083367" target="_blank" rel="noopener"><svg class="i"><use href="#i-wa"/></svg>+7 778 308 3367</a>
+    </div>
+  </div>
+</div>
+
+<!-- ============ ШАПКА ============ -->
+<header class="header" id="header">
+  <div class="container">
+    <a class="brand" href="#home" aria-label="Bala Time — на главную">
+      <span class="brand-logo"><img id="mainLogo" src="data:image/jpeg;base64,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" alt="Логотип Bala Time — Даму орталығы" width="200" height="112"></span>
+      <span class="brand-text"><b>BALA TIME</b><span>Даму орталығы · Центр развития</span></span>
+    </a>
+
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#home">Главная</a>
+      <a href="#about">О центре</a>
+      <a href="#services">Направления</a>
+      <a href="#team">Наши специалисты</a>
+      <a href="#prices">Прайс</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+
+    <a class="btn btn-grad header-cta" href="#contacts" data-book>Записаться на консультацию</a>
+
+    <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-controls="mnav" aria-expanded="false">
+      <svg class="i"><use href="#i-menu"/></svg>
+    </button>
+  </div>
+</header>
+
+<!-- мобильное меню -->
+<div class="mnav" id="mnav" aria-hidden="true">
+  <div class="mnav-backdrop" data-close></div>
+  <div class="mnav-panel" role="dialog" aria-modal="true" aria-label="Меню сайта">
+    <div class="mnav-top">
+      <span class="brand-logo"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-logo alt="Bala Time" width="160" height="90" style="height:44px"></span>
+      <button class="burger" type="button" data-close aria-label="Закрыть меню" style="display:inline-flex"><svg class="i"><use href="#i-x"/></svg></button>
+    </div>
+    <nav class="mnav-links" aria-label="Мобильная навигация">
+      <a href="#home">Главная <svg class="i"><use href="#i-arrow"/></svg></a>
+      <a href="#about">О центре <svg class="i"><use href="#i-arrow"/></svg></a>
+      <a href="#services">Направления <svg class="i"><use href="#i-arrow"/></svg></a>
+      <a href="#team">Наши специалисты <svg class="i"><use href="#i-arrow"/></svg></a>
+      <a href="#prices">Прайс <svg class="i"><use href="#i-arrow"/></svg></a>
+      <a href="#contacts">Контакты <svg class="i"><use href="#i-arrow"/></svg></a>
+    </nav>
+    <div class="mnav-foot">
+      <a class="btn btn-grad btn-block" href="#contacts" data-book>Записаться на консультацию</a>
+      <a class="btn btn-wa btn-block" href="https://wa.me/77783083367" target="_blank" rel="noopener"><svg class="i"><use href="#i-wa"/></svg>+7 778 308 3367</a>
+      <div class="mnav-social">
+        <a href="https://www.instagram.com/bala.time.qosshy?avpt=ZzkyamplYTE2Ymcz" target="_blank" rel="noopener"><svg class="i"><use href="#i-ig"/></svg>Instagram центра</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home" aria-labelledby="hero-title">
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge reveal"><span>Косшы</span>Коррекционно-развивающий центр</div>
+      <h1 id="hero-title" class="reveal" style="--d:.08s">Каждый ребёнок заслуживает возможности <span class="accent">раскрыть свой потенциал</span></h1>
+      <p class="hero-sub reveal" style="--d:.16s">Bala Time — центр развития, коррекции и поддержки детей. Помогаем развивать речь, коммуникативные, двигательные и познавательные навыки в комфортной и поддерживающей атмосфере.</p>
+      <div class="hero-actions reveal" style="--d:.24s">
+        <a class="btn btn-grad" href="#services">Наши направления <svg class="i"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-ghost" href="#contacts" data-book>Записаться</a>
+      </div>
+      <div class="hero-facts reveal" style="--d:.32s">
+        <div><b>с 2021</b><span>года помогаем детям</span></div>
+        <div><b>9</b><span>направлений занятий</span></div>
+        <div><b>1 : 1</b><span>и групповые форматы</span></div>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal" style="--d:.2s">
+      <!-- Фото: положите файл hero.jpg рядом с index.html — он появится автоматически -->
+      <figure class="photo hero-photo" data-photo="hero.jpg" data-alt="Занятия в центре Bala Time" style="margin:0">
+        <div class="art" aria-hidden="true">
+          <div class="orbit"></div>
+          <svg class="star i" viewBox="0 0 24 24" style="fill:currentColor;stroke:none"><use href="#i-star"/></svg>
+          <div class="blk b6"></div>
+          <div class="blk b4"></div><div class="blk b5"></div>
+          <div class="blk b1"></div><div class="blk b2"></div><div class="blk b3"></div>
+        </div>
+      </figure>
+      <div class="hero-card">
+        <h3>Bala Time<br>Косшы</h3>
+        <dl>
+          <div><dt>Формат</dt><dd>Индивидуальные и групповые занятия</dd></div>
+          <div><dt>Адрес</dt><dd>Рядом с ЖК «Сиреневый сад»</dd></div>
+          <div><dt>Первичная консультация</dt><dd>10 000 ₸</dd></div>
+        </dl>
+      </div>
+      <div class="hero-strip">
+        <a href="#svc-1"><span class="ic" style="background:var(--pink)"><svg class="i"><use href="#i-speech"/></svg></span>Логопед</a>
+        <a href="#svc-2"><span class="ic" style="background:var(--blue)"><svg class="i"><use href="#i-puzzle"/></svg></span>Дефектолог</a>
+        <a href="#svc-3"><span class="ic" style="background:var(--green)"><svg class="i"><use href="#i-run"/></svg></span>АФК</a>
+        <a href="#svc-9"><span class="ic" style="background:var(--violet)"><svg class="i"><use href="#i-school"/></svg></span>Подготовка к школе</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ О ЦЕНТРЕ ============ -->
+<section class="section about" id="about" aria-labelledby="about-title">
+  <div class="container">
+    <div class="about-text">
+      <span class="eyebrow reveal">О центре</span>
+      <h2 class="h2 reveal" id="about-title">Bala Time — пространство <em>развития и новых возможностей</em></h2>
+      <p class="reveal">Bala Time — детский коррекционно-развивающий центр, в котором специалисты помогают детям развивать речь, мышление, двигательные навыки, коммуникацию и самостоятельность.</p>
+      <p class="reveal">Мы создаём комфортную атмосферу, учитываем индивидуальные особенности каждого ребёнка и подбираем подходящие направления занятий. Работа начинается с первичной консультации, на которой специалист знакомится с ребёнком и обсуждает с родителями цели занятий.</p>
+
+      <div class="history reveal">
+        <div class="history-year">2021</div>
+        <p><b>Наша история</b>Bala Time работает в Косшы с 2021 года. Основатель и руководитель центра — Асель Нурлановна. За это время центр объединил несколько направлений коррекционно-развивающей работы с детьми.</p>
+      </div>
+    </div>
+
+    <div class="features">
+      <article class="feature reveal">
+        <div class="ic" style="background:var(--violet)"><svg class="i"><use href="#i-target"/></svg></div>
+        <h3>Индивидуальный подход</h3>
+        <p>Подбираем направления и темп занятий с учётом возраста, особенностей и интересов ребёнка.</p>
+      </article>
+      <article class="feature reveal" style="--d:.08s">
+        <div class="ic" style="background:var(--blue)"><svg class="i"><use href="#i-shield"/></svg></div>
+        <h3>Профессиональные занятия</h3>
+        <p>Логопед, дефектолог, АФК, массаж и развивающие программы — в одном центре.</p>
+      </article>
+      <article class="feature reveal">
+        <div class="ic" style="background:var(--pink)"><svg class="i"><use href="#i-heart"/></svg></div>
+        <h3>Поддерживающая атмосфера</h3>
+        <p>Спокойная, доброжелательная среда, в которой ребёнку комфортно учиться и пробовать новое.</p>
+      </article>
+      <article class="feature reveal" style="--d:.08s">
+        <div class="ic" style="background:var(--green)"><svg class="i"><use href="#i-sprout"/></svg></div>
+        <h3>Развитие важных навыков</h3>
+        <p>Речь, внимание, мышление, моторика, общение и самостоятельность в повседневной жизни.</p>
+      </article>
+      <article class="feature reveal">
+        <div class="ic" style="background:var(--yellow)"><svg class="i"><use href="#i-family"/></svg></div>
+        <div>
+          <h3>Работа с семьёй ребёнка</h3>
+          <p>Родители — главные партнёры специалистов. Консультации в ходе обучения бесплатны: обсуждаем динамику, отвечаем на вопросы и подсказываем, как поддерживать навыки дома.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ НАПРАВЛЕНИЯ ============ -->
+<section class="section services" id="services" aria-labelledby="services-title">
+  <div class="container">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow reveal">Направления и услуги</span>
+        <h2 class="h2 reveal" id="services-title">9 направлений <em>для развития ребёнка</em></h2>
+      </div>
+      <p class="lead reveal">Направления можно сочетать между собой. Подходящий набор занятий специалист предложит после первичной консультации.</p>
+    </div>
+
+    <div class="svc-grid">
+      <article class="svc reveal" id="svc-1" style="--c:var(--pink)">
+        <div class="svc-top"><span class="ic"><svg class="i"><use href="#i-speech"/></svg></span><span class="svc-num" aria-hidden="true">01</span></div>
+        <span class="svc-tag">Речь</span>
+        <h3>Логопед</h3>
+        <p>Занятия по развитию речи, звукопроизношения, артикуляции, словарного запаса и коммуникативных навыков.</p>
+        <button class="svc-link" type="button" data-service="Логопед">Записаться <svg class="i"><use href="#i-arrow"/></svg></button>
+      </article>
+
+      <article class="svc reveal" id="svc-2" style="--c:var(--blue);--d:.06s">
+        <div class="svc-top"><span class="ic"><svg class="i"><use href="#i-puzzle"/></svg></span><span class="svc-num" aria-hidden="true">02</span></div>
+        <span class="svc-tag">Познание</span>
+        <h3>Дефектолог</h3>
+        <p>Коррекционно-развивающая работа с учётом индивидуальных особенностей ребёнка. Развитие познавательных процессов, внимания, мышления и необходимых навыков.</p>
+        <button class="svc-link" type="button" data-service="Дефектолог">Записаться <svg class="i"><use href="#i-arrow"/></svg></button>
+      </article>
+
+      <article class="svc reveal" id="svc-3" style="--c:var(--green);--d:.12s">
+        <div class="svc-top"><span class="ic"><svg class="i"><use href="#i-run"/></svg></span><span class="svc-num" aria-hidden="true">03</span></div>
+        <span class="svc-tag">Движение</span>
+        <h3>АФК — адаптивная физическая культура</h3>
+        <p>Занятия, направленные на развитие двигательных навыков, координации, физической активности и контроля движений.</p>
+        <button class="svc-link" type="button" data-service="АФК — адаптивная физическая культура">Записаться <svg class="i"><use href="#i-arrow"/></svg></button>
+      </article>
+
+      <article class="svc reveal" id="svc-4" style="--c:#e0802a">
+        <div class="svc-top"><span class="ic"><svg class="i"><use href="#i-hand"/></svg></span><span class="svc-num" aria-hidden="true">04</span></div>
+        <span class="svc-tag">Тело</span>
+        <h3>Массаж</h3>
+        <p>Массажные процедуры в рамках услуг центра. Подробности и рекомендации — на консультации со специалистом.</p>
+        <button class="svc-link" type="button" data-service="Массаж">Записаться <svg class="i"><use href="#i-arrow"/></svg></button>
+      </article>
+
+      <article class="svc reveal" id="svc-5" style="--c:var(--violet);--d:.06s">
+        <div class="svc-top"><span class="ic"><svg class="i"><use href="#i-sense"/></svg></span><span class="svc-num" aria-hidden="true">05</span></div>
+        <span class="svc-tag">Ощущения</span>
+        <h3>Сенсорный массаж</h3>
+        <p>Направление, связанное с сенсорным восприятием, с индивидуально подобранными процедурами для каждого ребёнка.</p>
+        <button class="svc-link" type="button" data-service="Сенсорный массаж">Записаться <svg class="i"><use href="#i-arrow"/></svg></button>
+      </article>
+
+      <article class="svc reveal" id="svc-6" style="--c:#0f9aa8;--d:.12s">
+        <div class="svc-top"><span class="ic"><svg class="i"><use href="#i-sprout"/></svg></span><span class="svc-num" aria-hidden="true">06</span></div>
+        <span class="svc-tag">Речь и развитие</span>
+        <h3>ЗПРР</h3>
+        <p>Коррекционно-развивающие занятия для детей с задержкой психоречевого развития.</p>
+        <button class="svc-link" type="button" data-service="ЗПРР">Записаться <svg class="i"><use href="#i-arrow"/></svg></button>
+      </article>
+
+      <article class="svc reveal" id="svc-7" style="--c:#5326b3">
+        <div class="svc-top"><span class="ic"><svg class="i"><use href="#i-shapes"/></svg></span><span class="svc-num" aria-hidden="true">07</span></div>
+        <span class="svc-tag">Поддержка</span>
+        <h3>УО</h3>
+        <p>Развивающие и коррекционные занятия для детей с особенностями интеллектуального развития.</p>
+        <button class="svc-link" type="button" data-service="УО">Записаться <svg class="i"><use href="#i-arrow"/></svg></button>
+      </article>
+
+      <article class="svc reveal" id="svc-8" style="--c:#d99a00;--d:.06s">
+        <div class="svc-top"><span class="ic"><svg class="i"><use href="#i-star"/></svg></span><span class="svc-num" aria-hidden="true">08</span></div>
+        <span class="svc-tag">Комплексно</span>
+        <h3>Развивашка</h3>
+        <p>Комплексные развивающие занятия для детей. Развитие мышления, памяти, внимания, моторики, речи и социальных навыков.</p>
+        <button class="svc-link" type="button" data-service="Развивашка">Записаться <svg class="i"><use href="#i-arrow"/></svg></button>
+      </article>
+
+      <article class="svc reveal" id="svc-9" style="--c:var(--red);--d:.12s">
+        <div class="svc-top"><span class="ic"><svg class="i"><use href="#i-school"/></svg></span><span class="svc-num" aria-hidden="true">09</span></div>
+        <span class="svc-tag">1 класс</span>
+        <h3>Подготовка к школе</h3>
+        <p>Подготовка будущих первоклассников: развитие учебных навыков, знакомство с основами чтения, письма и счёта, подготовка к школьному обучению.</p>
+        <button class="svc-link" type="button" data-service="Подготовка к школе (1 класс)">Записаться <svg class="i"><use href="#i-arrow"/></svg></button>
+      </article>
+    </div>
+
+    <div class="svc-note reveal">
+      <p><b>Не знаете, с чего начать?</b> Запишитесь на первичную консультацию (диагностику / тестирование) — специалист познакомится с ребёнком и порекомендует подходящие направления.</p>
+      <a class="btn btn-white" href="#contacts" data-service-link="Первичная консультация">Записаться на консультацию</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ КОМУ ПОДХОДЯТ ============ -->
+<section class="section forwhom on-dark" id="forwhom" aria-labelledby="fw-title">
+  <div class="container">
+    <div class="fw-aside">
+      <span class="eyebrow reveal">Кому подходят занятия</span>
+      <h2 class="h2 reveal" id="fw-title">Поддержка для <em>каждого ребёнка</em></h2>
+      <p class="lead reveal">Мы работаем с детьми с разными особенностями развития и потребностями. Для каждого ребёнка подбираем направления, формат и темп занятий.</p>
+      <div class="note reveal">
+        <svg class="i"><use href="#i-info"/></svg>
+        <span>Развитие каждого ребёнка индивидуально. Мы не обещаем мгновенных результатов — мы последовательно работаем над навыками и регулярно обсуждаем с родителями достигнутую динамику.</span>
+      </div>
+    </div>
+
+    <ul class="fw-list">
+      <li class="fw-item reveal"><span class="chk"><svg class="i"><use href="#i-check"/></svg></span><div><b>Детям с расстройствами аутистического спектра (РАС)</b><span>Развитие коммуникации, речи и навыков взаимодействия.</span></div></li>
+      <li class="fw-item reveal" style="--d:.06s"><span class="chk"><svg class="i"><use href="#i-check"/></svg></span><div><b>Детям с СДВГ</b><span>Развитие внимания, самоорганизации и контроля движений.</span></div></li>
+      <li class="fw-item reveal"><span class="chk"><svg class="i"><use href="#i-check"/></svg></span><div><b>Детям с задержкой психоречевого развития</b><span>Комплексные занятия по развитию речи и познавательных навыков.</span></div></li>
+      <li class="fw-item reveal" style="--d:.06s"><span class="chk"><svg class="i"><use href="#i-check"/></svg></span><div><b>Детям с особенностями интеллектуального развития</b><span>Бережная работа в доступном ребёнку темпе.</span></div></li>
+      <li class="fw-item reveal"><span class="chk"><svg class="i"><use href="#i-check"/></svg></span><div><b>Детям, которым нужна помощь в развитии речи</b><span>Звукопроизношение, словарный запас, связная речь.</span></div></li>
+      <li class="fw-item reveal" style="--d:.06s"><span class="chk"><svg class="i"><use href="#i-check"/></svg></span><div><b>Детям, которым требуется подготовка к школе</b><span>Основы чтения, письма, счёта и учебные навыки.</span></div></li>
+      <li class="fw-item reveal"><span class="chk"><svg class="i"><use href="#i-check"/></svg></span><div><b>Детям, нуждающимся в дополнительном развитии определённых навыков</b><span>Моторика, память, мышление, социальные и бытовые навыки — по запросу семьи и рекомендации специалиста.</span></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ ПРИНЦИПЫ ============ -->
+<section class="section principles" id="principles" aria-labelledby="pr-title">
+  <div class="container">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow reveal">Наши принципы</span>
+        <h2 class="h2 reveal" id="pr-title">На чём строится <em>наша работа</em></h2>
+      </div>
+      <p class="lead reveal">Четыре правила, которым мы следуем в работе с каждым ребёнком и каждой семьёй.</p>
+    </div>
+    <div class="principles-grid">
+      <article class="principle reveal"><div class="principle-num">01</div><h3>Индивидуальный подход</h3><p>Программа и формат занятий подбираются под конкретного ребёнка, а не наоборот.</p></article>
+      <article class="principle reveal" style="--d:.08s"><div class="principle-num">02</div><h3>Внимание к особенностям каждого ребёнка</h3><p>Учитываем характер, темп, интересы и сенсорные особенности ребёнка.</p></article>
+      <article class="principle reveal" style="--d:.16s"><div class="principle-num">03</div><h3>Поддержка и сотрудничество с родителями</h3><p>Держим семью в курсе, советуем, как закреплять навыки дома.</p></article>
+      <article class="principle reveal" style="--d:.24s"><div class="principle-num">04</div><h3>Последовательная работа над навыками</h3><p>Регулярные занятия и шаг за шагом — от простого к сложному.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ СПЕЦИАЛИСТЫ / РУКОВОДИТЕЛЬ ============ -->
+<section class="section team" id="team" aria-labelledby="team-title">
+  <div class="container">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow reveal">Наши специалисты</span>
+        <h2 class="h2 reveal" id="team-title">Команда <em>Bala Time</em></h2>
+      </div>
+      <p class="lead reveal">Центр объединяет специалистов разных направлений, чтобы ребёнок получал комплексную поддержку в одном месте.</p>
+    </div>
+
+    <article class="leader reveal">
+      <!-- Фото руководителя: положите файл leader.jpg — оно заменит монограмму автоматически -->
+      <figure class="photo leader-photo" data-photo="leader.jpg" data-alt="Асель Нурлановна — основатель и руководитель Bala Time" style="margin:0">
+        <div class="art" aria-hidden="true"><div class="monogram">АН</div></div>
+      </figure>
+      <div class="leader-body">
+        <span class="leader-role">Руководитель центра</span>
+        <h3>Асель Нурлановна</h3>
+        <p class="leader-pos">Основатель и руководитель Bala Time</p>
+        <p class="leader-text">Асель Нурлановна основала Bala Time в 2021 году и руководит центром. Сегодня здесь работают направления коррекционно-развивающей помощи детям — от занятий с логопедом и дефектологом до подготовки к школе. Задать вопрос о работе центра можно через Instagram руководителя или WhatsApp центра.</p>
+        <div class="leader-actions">
+          <a class="btn btn-white" href="https://www.instagram.com/asel.nnurlanovna?bqrl=enVsanZyMXoxZDEx" target="_blank" rel="noopener"><svg class="i"><use href="#i-ig"/></svg>Instagram руководителя</a>
+          <a class="btn btn-ghost" href="https://wa.me/77783083367" target="_blank" rel="noopener"><svg class="i"><use href="#i-wa"/></svg>Написать в WhatsApp</a>
+        </div>
+      </div>
+    </article>
+
+    <div class="roles reveal">
+      <div>
+        <h3>Занятия ведут специалисты по направлениям</h3>
+        <p>Узнать подробнее о специалистах и их опыте можно на первичной консультации или в Instagram центра.</p>
+        <div class="chips">
+          <span class="chip">Логопед</span><span class="chip">Дефектолог</span><span class="chip">АФК</span><span class="chip">Массаж</span><span class="chip">Сенсорный массаж</span><span class="chip">Развивающие занятия</span><span class="chip">Подготовка к школе</span>
+        </div>
+      </div>
+      <a class="btn btn-outline" href="https://www.instagram.com/bala.time.qosshy?avpt=ZzkyamplYTE2Ymcz" target="_blank" rel="noopener"><svg class="i"><use href="#i-ig"/></svg>Instagram центра</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ПРАЙС ============ -->
+<section class="section prices" id="prices" aria-labelledby="price-title">
+  <div class="container">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow reveal">Прайс</span>
+        <h2 class="h2 reveal" id="price-title">Стоимость <em>занятий</em></h2>
+      </div>
+      <p class="lead reveal">Цены указаны в тенге согласно действующему прайс-листу центра. Точный формат занятий подбирается после консультации.</p>
+    </div>
+
+    <div class="price-consult reveal">
+      <div class="pc-main">
+        <div>
+          <span class="pc-label">Шаг 1</span>
+          <h3>Первичная консультация</h3>
+          <p class="sub">Диагностика / тестирование</p>
+        </div>
+        <div class="price-big">10 000<small>₸</small></div>
+      </div>
+      <div class="pc-free">
+        <span class="pc-label">В ходе обучения</span>
+        <b>Бесплатно</b>
+        <span>Консультация в ходе обучения — без дополнительной оплаты.</span>
+      </div>
+    </div>
+
+    <div class="price-grid">
+      <article class="plan group reveal">
+        <div class="plan-head">
+          <span class="ic"><svg class="i"><use href="#i-users"/></svg></span>
+          <div><h3>Групповые занятия</h3><p>По программе обучения</p></div>
+        </div>
+        <div class="plan-rows">
+          <div class="row">
+            <div class="row-l"><b>С 10:00 до 13:00</b><span>Групповой формат</span></div>
+            <div class="row-p">150 000<small>₸</small></div>
+          </div>
+          <div class="row">
+            <div class="row-l"><b>С 10:00 до 18:00</b><span>Групповой формат</span></div>
+            <div class="row-p">180 000<small>₸</small></div>
+          </div>
+          <p class="plan-info"><svg class="i"><use href="#i-clock"/></svg><span>Расписание и наличие мест в группах уточняйте в WhatsApp: <a href="https://wa.me/77783083367" target="_blank" rel="noopener" style="text-decoration:underline">+7 778 308 3367</a></span></p>
+        </div>
+        <div class="plan-foot"><a class="btn btn-outline btn-block" href="#contacts" data-service-link="Групповые занятия">Записаться в группу</a></div>
+      </article>
+
+      <article class="plan indiv reveal" style="--d:.08s">
+        <div class="plan-head">
+          <span class="ic"><svg class="i"><use href="#i-user"/></svg></span>
+          <div><h3>Индивидуальные занятия</h3><p>По программе обучения</p></div>
+        </div>
+        <div class="plan-rows">
+          <div class="row"><div class="row-l"><b>2 раза в неделю</b><span class="badge">8 занятий</span></div><div class="row-p">40 000<small>₸</small></div></div>
+          <div class="row"><div class="row-l"><b>3 раза в неделю</b><span class="badge">12 занятий</span></div><div class="row-p">60 000<small>₸</small></div></div>
+          <div class="row"><div class="row-l"><b>4 раза в неделю</b><span class="badge">16 занятий</span></div><div class="row-p">80 000<small>₸</small></div></div>
+          <div class="row"><div class="row-l"><b>5 раз в неделю</b><span class="badge">20 занятий</span></div><div class="row-p">100 000<small>₸</small></div></div>
+        </div>
+        <div class="plan-foot"><a class="btn btn-outline btn-block" href="#contacts" data-service-link="Индивидуальные занятия" style="--fg:#c2185b;border-color:#e8336f">Записаться на индивидуальные занятия</a></div>
+      </article>
+    </div>
+
+    <div class="rules reveal" role="note" aria-labelledby="rules-title">
+      <span class="ic"><svg class="i"><use href="#i-alert"/></svg></span>
+      <div>
+        <h3 id="rules-title">Важные условия посещения</h3>
+        <ul class="rules-list">
+          <li><svg class="i"><use href="#i-x"/></svg>Пропущенное занятие сгорает и не восстанавливается</li>
+          <li><svg class="i"><use href="#i-x"/></svg>Перенос занятий не предусмотрен</li>
+          <li><svg class="i"><use href="#i-x"/></svg>Возврат денежных средств не производится</li>
+        </ul>
+        <p class="rules-text">При пропуске занятия по любой причине занятие сгорает и не восстанавливается. Перенос занятий не предусмотрен. Возврат денежных средств не производится.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ КОНТАКТЫ ============ -->
+<section class="section contacts on-dark" id="contacts" aria-labelledby="contacts-title">
+  <div class="container">
+    <div>
+      <span class="eyebrow reveal">Контакты и запись</span>
+      <h2 class="h2 reveal" id="contacts-title">Запишитесь <em>на консультацию</em></h2>
+      <p class="lead reveal">Напишите нам в WhatsApp или оставьте заявку — мы ответим, подберём удобное время и расскажем о направлениях.</p>
+
+      <div class="ccards">
+        <a class="ccard reveal" href="https://wa.me/77783083367" target="_blank" rel="noopener">
+          <span class="ic ic-wa"><svg class="i"><use href="#i-wa"/></svg></span>
+          <div><small>WhatsApp</small><b>+7 778 308 3367</b></div>
+          <span class="go">Написать <svg class="i"><use href="#i-arrow-up"/></svg></span>
+        </a>
+        <a class="ccard reveal" style="--d:.06s" href="https://www.instagram.com/bala.time.qosshy?avpt=ZzkyamplYTE2Ymcz" target="_blank" rel="noopener">
+          <span class="ic ic-ig"><svg class="i"><use href="#i-ig"/></svg></span>
+          <div><small>Instagram центра</small><b>@bala.time.qosshy</b></div>
+          <span class="go">Открыть <svg class="i"><use href="#i-arrow-up"/></svg></span>
+        </a>
+        <a class="ccard reveal" href="https://www.instagram.com/asel.nnurlanovna?bqrl=enVsanZyMXoxZDEx" target="_blank" rel="noopener">
+          <span class="ic ic-ig"><svg class="i"><use href="#i-user"/></svg></span>
+          <div><small>Instagram руководителя</small><b>@asel.nnurlanovna</b></div>
+          <span class="go">Открыть <svg class="i"><use href="#i-arrow-up"/></svg></span>
+        </a>
+        <a class="ccard reveal" style="--d:.06s" href="https://www.google.com/maps/search/?api=1&amp;query=%D0%9A%D0%BE%D1%81%D1%88%D1%8B%20%D0%96%D0%9A%20%D0%A1%D0%B8%D1%80%D0%B5%D0%BD%D0%B5%D0%B2%D1%8B%D0%B9%20%D1%81%D0%B0%D0%B4" target="_blank" rel="noopener">
+          <span class="ic ic-pin"><svg class="i"><use href="#i-pin"/></svg></span>
+          <div><small>Адрес</small><b>Косшы, Акмолинская обл., рядом с ЖК «Сиреневый сад»</b></div>
+          <span class="go">На карте <svg class="i"><use href="#i-arrow-up"/></svg></span>
+        </a>
+      </div>
+    </div>
+
+    <div class="form-card reveal" style="--d:.1s">
+      <h3>Заявка на запись</h3>
+      <p>Заполните форму — откроется WhatsApp с готовым сообщением для центра.</p>
+      <form class="form" id="leadForm" novalidate>
+        <div class="field">
+          <label for="f-name">Имя родителя <span class="req" aria-hidden="true">*</span></label>
+          <input id="f-name" name="name" type="text" autocomplete="name" placeholder="Например, Айгерим" required aria-describedby="e-name">
+          <span class="err" id="e-name">Укажите ваше имя</span>
+        </div>
+        <div class="field">
+          <label for="f-phone">Номер телефона <span class="req" aria-hidden="true">*</span></label>
+          <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (7__) ___-__-__" required aria-describedby="e-phone">
+          <span class="err" id="e-phone">Введите номер полностью (10–11 цифр)</span>
+        </div>
+        <div class="field full">
+          <label for="f-service">Интересующее направление <span class="req" aria-hidden="true">*</span></label>
+          <select id="f-service" name="service" required aria-describedby="e-service">
+            <option value="">Выберите направление</option>
+            <option>Первичная консультация</option>
+            <option>Логопед</option>
+            <option>Дефектолог</option>
+            <option>АФК — адаптивная физическая культура</option>
+            <option>Массаж</option>
+            <option>Сенсорный массаж</option>
+            <option>ЗПРР</option>
+            <option>УО</option>
+            <option>Развивашка</option>
+            <option>Подготовка к школе (1 класс)</option>
+            <option>Групповые занятия</option>
+            <option>Индивидуальные занятия</option>
+            <option>Пока не знаю — нужна консультация</option>
+          </select>
+          <span class="err" id="e-service">Выберите направление</span>
+        </div>
+        <div class="field full">
+          <label for="f-age">Возраст ребёнка <span class="req" aria-hidden="true">*</span></label>
+          <input id="f-age" name="age" type="text" placeholder="Например, 4 года" maxlength="40" required aria-describedby="e-age">
+          <span class="err" id="e-age">Укажите возраст ребёнка</span>
+        </div>
+        <div class="field full">
+          <label for="f-comment">Комментарий</label>
+          <textarea id="f-comment" name="comment" maxlength="600" placeholder="Что вас беспокоит, удобное время для занятий, вопросы"></textarea>
+        </div>
+        <p class="form-note"><svg class="i"><use href="#i-lock"/></svg>Данные не сохраняются на сайте: после нажатия кнопки откроется WhatsApp с вашей заявкой, останется только нажать «Отправить».</p>
+        <button class="btn btn-wa" type="submit"><svg class="i"><use href="#i-wa"/></svg>Отправить заявку в WhatsApp</button>
+        <p class="form-ok" id="formOk" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ ФУТЕР ============ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a href="#home" class="brand-logo" aria-label="Bala Time — наверх"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-logo alt="Логотип Bala Time" width="200" height="112" loading="lazy"></a>
+        <div class="footer-name">BALA TIME · Даму орталығы</div>
+        <p>Детский коррекционно-развивающий центр в Косшы. Логопед, дефектолог, АФК, массаж, развивающие занятия и подготовка к школе — с 2021 года.</p>
+        <div class="socials">
+          <a href="https://wa.me/77783083367" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="i"><use href="#i-wa"/></svg></a>
+          <a href="https://www.instagram.com/bala.time.qosshy?avpt=ZzkyamplYTE2Ymcz" target="_blank" rel="noopener" aria-label="Instagram центра"><svg class="i"><use href="#i-ig"/></svg></a>
+          <a href="https://www.instagram.com/asel.nnurlanovna?bqrl=enVsanZyMXoxZDEx" target="_blank" rel="noopener" aria-label="Instagram руководителя"><svg class="i"><use href="#i-user"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Навигация</h4>
+        <ul>
+          <li><a href="#home">Главная</a></li>
+          <li><a href="#about">О центре</a></li>
+          <li><a href="#services">Направления</a></li>
+          <li><a href="#team">Наши специалисты</a></li>
+          <li><a href="#prices">Прайс</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Направления</h4>
+        <ul>
+          <li><a href="#svc-1">Логопед</a></li>
+          <li><a href="#svc-2">Дефектолог</a></li>
+          <li><a href="#svc-3">АФК</a></li>
+          <li><a href="#svc-4">Массаж</a></li>
+          <li><a href="#svc-8">Развивашка</a></li>
+          <li><a href="#svc-9">Подготовка к школе</a></li>
+        </ul>
+      </div>
+      <div class="footer-contacts">
+        <h4>Контакты</h4>
+        <ul>
+          <li><a href="https://wa.me/77783083367" target="_blank" rel="noopener"><svg class="i"><use href="#i-wa"/></svg>+7 778 308 3367</a></li>
+          <li><a href="https://www.instagram.com/bala.time.qosshy?avpt=ZzkyamplYTE2Ymcz" target="_blank" rel="noopener"><svg class="i"><use href="#i-ig"/></svg>@bala.time.qosshy</a></li>
+          <li><span><svg class="i"><use href="#i-pin"/></svg>Косшы, Акмолинская область, рядом с ЖК «Сиреневый сад»</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Bala Time. Все права защищены.</span>
+      <span>Даму орталығы · Центр развития</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" id="waFloat" href="https://wa.me/77783083367" target="_blank" rel="noopener" aria-label="Написать в WhatsApp"><svg class="i"><use href="#i-wa"/></svg></a>
+
+<script>
+(function(){
+  'use strict';
+  var WA_NUMBER = '77783083367';
+  var doc = document.documentElement;
+  doc.classList.add('js');
+
+  /* --- Логотип хранится в файле один раз и копируется в меню и футер --- */
+  var logoSrc = document.getElementById('mainLogo').src;
+  document.querySelectorAll('img[data-logo]').forEach(function(i){ i.src = logoSrc; });
+  var fav = document.querySelector('link[rel="icon"]'); if (fav) fav.href = logoSrc;
+
+  /* --- Шапка: тень при прокрутке + плавающая кнопка WhatsApp --- */
+  var header = document.getElementById('header');
+  var waFloat = document.getElementById('waFloat');
+  function onScroll(){
+    var y = window.scrollY || window.pageYOffset;
+    header.classList.toggle('scrolled', y > 10);
+    waFloat.classList.toggle('show', y > 500);
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  /* --- Мобильное меню --- */
+  var mnav = document.getElementById('mnav');
+  var burger = document.getElementById('burger');
+  var lastFocus = null;
+  function openMenu(){
+    lastFocus = document.activeElement;
+    mnav.classList.add('open');
+    mnav.setAttribute('aria-hidden','false');
+    burger.setAttribute('aria-expanded','true');
+    document.body.style.overflow = 'hidden';
+    var first = mnav.querySelector('.mnav-links a');
+    if (first) setTimeout(function(){ first.focus(); }, 50);
+  }
+  function closeMenu(){
+    if (!mnav.classList.contains('open')) return;
+    mnav.classList.remove('open');
+    mnav.setAttribute('aria-hidden','true');
+    burger.setAttribute('aria-expanded','false');
+    document.body.style.overflow = '';
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  burger.addEventListener('click', openMenu);
+  mnav.addEventListener('click', function(e){
+    if (e.target.closest('[data-close]') || e.target.closest('a')) closeMenu();
+  });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') closeMenu(); });
+  window.addEventListener('resize', function(){ if (window.innerWidth > 1100) closeMenu(); });
+
+  /* --- Подсветка активного пункта меню --- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var sectionIds = ['home','about','services','team','prices','contacts'];
+  var sections = sectionIds.map(function(id){ return document.getElementById(id); }).filter(Boolean);
+  function setActive(){
+    var pos = (window.scrollY || window.pageYOffset) + window.innerHeight * 0.35;
+    var current = 'home';
+    sections.forEach(function(s){ if (s.offsetTop <= pos) current = s.id; });
+    // секции «Кому подходят» и «Принципы» относятся к разделу «Направления»
+    navLinks.forEach(function(a){ a.classList.toggle('active', a.getAttribute('href') === '#' + current); });
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+  setActive();
+
+  /* --- Анимации появления --- */
+  var reveals = document.querySelectorAll('.reveal, .principle');
+  if ('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold:0.12, rootMargin:'0px 0px -40px 0px'});
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* --- Фотографии: подгружаются, только если файл существует --- */
+  document.querySelectorAll('[data-photo]').forEach(function(fig){
+    var img = new Image();
+    img.decoding = 'async';
+    img.onload = function(){
+      img.alt = fig.getAttribute('data-alt') || '';
+      fig.appendChild(img);
+      requestAnimationFrame(function(){ fig.classList.add('has-img'); });
+    };
+    img.src = fig.getAttribute('data-photo');
+  });
+
+  /* --- Форма заявки → WhatsApp --- */
+  var form = document.getElementById('leadForm');
+  var serviceSelect = document.getElementById('f-service');
+  var okBox = document.getElementById('formOk');
+
+  function selectService(name){
+    if (!name) return;
+    for (var i = 0; i < serviceSelect.options.length; i++){
+      if (serviceSelect.options[i].text === name){ serviceSelect.selectedIndex = i; break; }
+    }
+    serviceSelect.closest('.field').classList.remove('invalid');
+  }
+  function goToForm(name){
+    selectService(name);
+    var target = document.getElementById('contacts');
+    target.scrollIntoView({behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
+    setTimeout(function(){ document.getElementById('f-name').focus({preventScroll:true}); }, 700);
+  }
+  document.querySelectorAll('[data-service]').forEach(function(btn){
+    btn.addEventListener('click', function(){ goToForm(btn.getAttribute('data-service')); });
+  });
+  document.querySelectorAll('[data-service-link]').forEach(function(a){
+    a.addEventListener('click', function(e){ e.preventDefault(); goToForm(a.getAttribute('data-service-link')); });
+  });
+
+  // маска телефона: +7 (XXX) XXX-XX-XX
+  var phone = document.getElementById('f-phone');
+  function digitsOf(v){ return (v || '').replace(/\D/g, ''); }
+  phone.addEventListener('input', function(){
+    var d = digitsOf(phone.value);
+    if (!d) { phone.value = ''; return; }
+    if (d[0] === '8') d = '7' + d.slice(1);
+    if (d[0] !== '7') d = '7' + d;
+    d = d.slice(0, 11);
+    var out = '+7';
+    if (d.length > 1) out += ' (' + d.slice(1, 4);
+    if (d.length >= 4) out += ')';
+    if (d.length > 4) out += ' ' + d.slice(4, 7);
+    if (d.length > 7) out += '-' + d.slice(7, 9);
+    if (d.length > 9) out += '-' + d.slice(9, 11);
+    phone.value = out;
+  });
+
+  function setInvalid(input, bad){
+    input.closest('.field').classList.toggle('invalid', bad);
+    input.setAttribute('aria-invalid', bad ? 'true' : 'false');
+    return !bad;
+  }
+  form.querySelectorAll('input,select').forEach(function(el){
+    el.addEventListener('input', function(){ el.closest('.field').classList.remove('invalid'); el.removeAttribute('aria-invalid'); });
+    el.addEventListener('change', function(){ el.closest('.field').classList.remove('invalid'); el.removeAttribute('aria-invalid'); });
+  });
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = form.name.value.trim();
+    var tel = phone.value.trim();
+    var service = serviceSelect.value;
+    var age = form.age.value.trim();
+    var comment = form.comment.value.trim();
+    var telDigits = digitsOf(tel);
+
+    var ok = true;
+    ok = setInvalid(form.name, name.length < 2) && ok;
+    ok = setInvalid(phone, telDigits.length < 10 || telDigits.length > 12) && ok;
+    ok = setInvalid(serviceSelect, !service) && ok;
+    ok = setInvalid(form.age, !age) && ok;
+    if (!ok){
+      var firstBad = form.querySelector('.field.invalid input, .field.invalid select');
+      if (firstBad) firstBad.focus();
+      return;
+    }
+
+    var lines = [
+      'Здравствуйте! Заявка с сайта Bala Time.',
+      '',
+      'Имя родителя: ' + name,
+      'Телефон: ' + tel,
+      'Направление: ' + service,
+      'Возраст ребёнка: ' + age
+    ];
+    if (comment) lines.push('Комментарий: ' + comment);
+    var url = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(lines.join('\n'));
+
+    var win = window.open(url, '_blank');
+    if (win) { try { win.opener = null; } catch (err) {} } else { window.location.href = url; }
+
+    okBox.textContent = 'Заявка подготовлена. Если WhatsApp не открылся автоматически, напишите нам: +7 778 308 3367.';
+    okBox.classList.add('show');
+  });
+})();
+</script>
+</body>
+</html>
