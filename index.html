@@ -9,9 +9,10 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Bala Time — Даму орталығы">
 <meta property="og:description" content="Коррекционно-развивающий центр для детей в Косшы. Запись: WhatsApp +7 778 308 3367.">
-<meta property="og:image" content="img/logo.jpg">
+<meta property="og:image" content="img/zanyatie-gruppa.jpg">
 <meta property="og:locale" content="ru_RU">
 <link rel="icon" href="img/logo.jpg">
+<link rel="preload" as="image" href="img/zanyatie-gruppa.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
@@ -154,7 +155,11 @@ html[lang="kk"] .svc-go::before{content:"Жазылу"}
 .hero-title .l4{padding-left:5em}
 .hero-title em{color:var(--accent)}
 figcaption{font-size:13px;color:var(--muted);margin-top:12px;display:flex;justify-content:space-between;gap:12px}
-.hero-intro{grid-column:7/12;grid-row:3;margin-top:clamp(40px,5vw,72px);padding-top:24px;border-top:1px solid var(--line)}
+.hero-photo{grid-column:1/9;grid-row:3;margin-top:clamp(48px,6vw,88px)}
+.hero-photo .ph{aspect-ratio:4/3;overflow:hidden;background:var(--paper)}
+.hero-photo img{width:100%;height:100%;object-fit:cover}
+.hero-intro{grid-column:9/13;grid-row:3;align-self:end;margin-top:clamp(40px,5vw,72px);padding-top:24px;border-top:1px solid var(--line);padding-bottom:34px}
+.hero-intro .hero-actions{flex-direction:column;align-items:flex-start}
 .hero-intro p{font-size:clamp(17px,1.35vw,19px);line-height:1.6;color:var(--ink-2);max-width:520px}
 .hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px;margin-top:32px}
 
@@ -373,7 +378,9 @@ figcaption{font-size:13px;color:var(--muted);margin-top:12px;display:flex;justif
 }
 @media (max-width:1120px){
   .hero-title{grid-column:1/13;font-size:clamp(44px,7.4vw,84px)}
-  .hero-intro{grid-column:5/13;grid-row:3;margin-top:48px}
+  .hero-photo{grid-column:1/13;grid-row:3;margin-top:48px}
+  .hero-intro{grid-column:5/13;grid-row:4;margin-top:40px;padding-bottom:0}
+  .hero-intro .hero-actions{flex-direction:row;align-items:center}
   .fact{grid-column:span 6;border-right:0;border-bottom:1px solid var(--line)}
   .fact + .fact{padding-left:0}
   .fact:nth-child(odd){border-right:1px solid var(--line)}
@@ -414,7 +421,9 @@ figcaption{font-size:13px;color:var(--muted);margin-top:12px;display:flex;justif
   .hero-title .l2{padding-left:1em}
   .hero-title .l3{padding-left:0}
   .hero-title .l4{padding-left:1.4em}
-  .hero-intro{grid-column:1/13;grid-row:3;margin-top:36px}
+  .hero-photo{grid-column:1/13;grid-row:3;margin:32px calc(var(--pad) * -1) 0}
+  .hero-photo figcaption{padding:0 var(--pad)}
+  .hero-intro{grid-column:1/13;grid-row:4;margin-top:32px}
   .hero-actions{flex-direction:column;align-items:stretch}
   .hero-actions .btn{width:100%}
   .hero-actions .arrow{align-self:flex-start}
@@ -523,6 +532,11 @@ figcaption{font-size:13px;color:var(--muted);margin-top:12px;display:flex;justif
       <span class="l4"><em>свой потенциал</em></span>
     </h1>
 
+
+    <figure class="hero-photo">
+      <div class="ph rv" style="--d:.15s"><img src="img/zanyatie-gruppa.jpg" alt="Групповое занятие в Bala Time: дети сидят на ковре и играют на барабанах" width="1400" height="1050" fetchpriority="high"></div>
+      <figcaption><span>Групповое занятие в Bala Time</span><span>Косшы</span></figcaption>
+    </figure>
 
     <div class="hero-intro rv" style="--d:.2s">
       <p>Bala Time — центр развития, коррекции и поддержки детей. Помогаем развивать речь, коммуникативные, двигательные и познавательные навыки в комфортной и поддерживающей атмосфере.</p>
@@ -876,6 +890,8 @@ figcaption{font-size:13px;color:var(--muted);margin-top:12px;display:flex;justif
     "С 2021 года":"2021 жылдан бері",
     "Bala Time — центр развития, коррекции и поддержки детей. Помогаем развивать речь, коммуникативные, двигательные и познавательные навыки в комфортной и поддерживающей атмосфере.":"Bala Time — балаларды дамыту, түзету және қолдау орталығы. Жайлы әрі қамқор ортада балалардың сөйлеу, қарым-қатынас, қимыл-қозғалыс және танымдық дағдыларын дамытуға көмектесеміз.",
     "Записаться":"Жазылу",
+    "Групповое занятие в Bala Time":"Bala Time-дағы топтық сабақ",
+    "Групповое занятие в Bala Time: дети сидят на ковре и играют на барабанах":"Bala Time-дағы топтық сабақ: балалар кілемде отырып барабан ойнап жатыр",
     "Наши направления":"Біздің бағыттар",
     "год открытия центра":"орталықтың ашылған жылы",
     "направлений занятий":"сабақ бағыты",

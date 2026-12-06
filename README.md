@@ -9,6 +9,7 @@
 ## Файлы
 - `index.html` — весь сайт (стили и скрипты внутри).
 - `img/logo.jpg` — логотип.
+- `img/zanyatie-gruppa.jpg` — фото на главном экране (групповое занятие).
 - `img/asel-nurlanovna.jpg` — фото руководителя.
 - `img/zanyatie-logoped.jpg` — фото в разделе «Наши специалисты».
 
