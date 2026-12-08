@@ -11,7 +11,14 @@
 <meta property="og:description" content="Коррекционно-развивающий центр для детей в Косшы. Запись: WhatsApp +7 778 308 3367.">
 <meta property="og:image" content="img/zanyatie-gruppa.jpg">
 <meta property="og:locale" content="ru_RU">
-<link rel="icon" href="img/logo.jpg">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Bala Time">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Bala Time">
 <link rel="preload" as="image" href="img/zanyatie-gruppa.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -354,6 +361,37 @@ figcaption{font-size:13px;color:var(--muted);margin-top:12px;display:flex;justif
 .mbar{display:none}
 
 /* ============================================================
+   УСТАНОВКА ПРИЛОЖЕНИЯ
+   ============================================================ */
+.inst-link{background:none;border:0;padding:0;cursor:pointer;font:inherit;color:inherit;display:inline-flex;align-items:center;gap:8px;border-bottom:1px solid currentColor;padding-bottom:2px}
+.inst-link svg{width:16px;height:16px}
+.is-app .inst-only{display:none!important}
+.install{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:120;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 18px 50px -18px rgba(20,18,15,.35);padding:16px;display:grid;grid-template-columns:52px 1fr;gap:12px 14px;align-items:center;transform:translateY(130%);transition:transform .45s var(--ease)}
+.install.show{transform:none}
+.install img{width:52px;height:52px;border-radius:12px;border:1px solid var(--line-soft)}
+.install b{display:block;font-weight:600;font-size:16px;line-height:1.3}
+.install p{font-size:14px;color:var(--muted);line-height:1.45;margin-top:2px}
+.install-actions{grid-column:1/-1;display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center}
+.install-actions .btn{min-height:46px;font-size:15px}
+.install-later{background:none;border:0;padding:12px 10px;font-size:15px;color:var(--muted);cursor:pointer}
+.inst-open .mbar{transform:translateY(110%)!important}
+@media (min-width:721px){.install{left:auto;right:24px;bottom:24px;width:380px}}
+
+.ihelp{position:fixed;inset:0;z-index:250;background:rgba(19,18,17,.55);display:flex;align-items:flex-end;justify-content:center;padding:12px;opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
+.ihelp.open{opacity:1;visibility:visible}
+.ihelp-box{background:#fff;border-radius:22px;width:min(460px,100%);padding:28px 24px calc(22px + env(safe-area-inset-bottom));transform:translateY(24px);transition:transform .35s var(--ease)}
+.ihelp.open .ihelp-box{transform:none}
+.ihelp-box h3{font-size:32px;line-height:1.05}
+.ihelp-box ol{counter-reset:s;margin-top:20px;border-top:1px solid var(--ink)}
+.ihelp-box li{counter-increment:s;display:grid;grid-template-columns:28px 1fr;gap:10px;padding:14px 0;border-bottom:1px solid var(--line);font-size:16px;line-height:1.45}
+.ihelp-box li::before{content:counter(s);font-family:var(--serif);font-size:22px;line-height:1.1;color:var(--accent)}
+.ihelp-box .ih-ic{width:20px;height:20px;display:inline-block;vertical-align:-4px;margin-left:6px;color:#007aff}
+.ihelp-box .btn{margin-top:22px;width:100%}
+.ihelp [data-os]{display:none}
+.ihelp[data-os="ios"] [data-os="ios"],.ihelp[data-os="other"] [data-os="other"]{display:grid}
+@media (min-width:721px){.ihelp{align-items:center}}
+
+/* ============================================================
    ПОЯВЛЕНИЕ
    ============================================================ */
 .js .rv{opacity:0;transform:translateY(22px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
@@ -514,6 +552,7 @@ figcaption{font-size:13px;color:var(--muted);margin-top:12px;display:flex;justif
   <div class="mmenu-foot">
     <a class="btn" href="#contacts" data-pick="Первичная консультация">Записаться на консультацию</a>
     <a class="btn btn-line" href="https://wa.me/77783083367" target="_blank" rel="noopener">WhatsApp · +7 778 308 3367</a>
+    <button class="btn btn-line inst-only" type="button" data-install>Установить приложение</button>
     <p>Косшы, рядом с ЖК «Сиреневый сад»</p>
   </div>
 </div>
@@ -852,10 +891,35 @@ figcaption{font-size:13px;color:var(--muted);margin-top:12px;display:flex;justif
     <p class="ft-mark" aria-hidden="true">Bala Time <em>Даму орталығы</em></p>
     <div class="ft-bottom">
       <span>© 2026 Bala Time. Все права защищены.</span>
+      <button class="inst-link inst-only" type="button" data-install><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>Установить приложение</button>
       <span>Коррекционно-развивающий центр · с 2021 года</span>
     </div>
   </div>
 </footer>
+
+<div class="install" id="install" role="dialog" aria-labelledby="inst-title" aria-hidden="true">
+  <img src="icons/icon-192.png" alt="" width="52" height="52">
+  <div><b id="inst-title">Приложение Bala Time</b><p>Установите на телефон — сайт будет открываться с иконки, как приложение.</p></div>
+  <div class="install-actions">
+    <button class="btn" type="button" data-install>Установить</button>
+    <button class="install-later" type="button" id="instLater">Не сейчас</button>
+  </div>
+</div>
+
+<div class="ihelp" id="ihelp" role="dialog" aria-modal="true" aria-labelledby="ihelp-title" aria-hidden="true" data-os="other">
+  <div class="ihelp-box">
+    <h3 id="ihelp-title">Как установить приложение</h3>
+    <ol>
+      <li data-os="ios"><span>Нажмите кнопку «Поделиться» внизу экрана Safari <svg class="ic ih-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M8 7l4-4 4 4"/><path d="M6 11H5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-1"/></svg></span></li>
+      <li data-os="ios"><span>Выберите «На экран „Домой“»</span></li>
+      <li data-os="ios"><span>Нажмите «Добавить» — иконка Bala Time появится на экране телефона</span></li>
+      <li data-os="other"><span>Откройте меню браузера (⋮ или ≡)</span></li>
+      <li data-os="other"><span>Выберите «Установить приложение» или «Добавить на главный экран»</span></li>
+      <li data-os="other"><span>Подтвердите — иконка Bala Time появится на экране телефона</span></li>
+    </ol>
+    <button class="btn" type="button" data-ihelp-close>Понятно</button>
+  </div>
+</div>
 
 <div class="mbar" id="mbar">
   <a class="btn" href="#contacts" data-pick="Первичная консультация">Записаться</a>
@@ -1040,7 +1104,20 @@ figcaption{font-size:13px;color:var(--muted);margin-top:12px;display:flex;justif
     "Ваше имя":"Атыңыз",
     "Например, 4 года":"Мысалы, 4 жас",
     "Что вас беспокоит, удобное время, вопросы":"Сізді не алаңдатады, ыңғайлы уақыт, сұрақтар",
-    "Язык сайта / Сайт тілі":"Сайт тілі / Язык сайта"
+    "Язык сайта / Сайт тілі":"Сайт тілі / Язык сайта",
+    "Установить приложение":"Қосымшаны орнату",
+    "Приложение Bala Time":"Bala Time қосымшасы",
+    "Установите на телефон — сайт будет открываться с иконки, как приложение.":"Телефонға орнатыңыз — сайт қосымша сияқты белгішеден ашылады.",
+    "Установить":"Орнату",
+    "Не сейчас":"Кейін",
+    "Как установить приложение":"Қосымшаны қалай орнатуға болады",
+    "Нажмите кнопку «Поделиться» внизу экрана Safari":"Safari экранының төменгі жағындағы «Бөлісу» («Поделиться») батырмасын басыңыз",
+    "Выберите «На экран „Домой“»":"«Басты экранға қосу» («На экран „Домой“») тармағын таңдаңыз",
+    "Нажмите «Добавить» — иконка Bala Time появится на экране телефона":"«Қосу» («Добавить») батырмасын басыңыз — телефон экранында Bala Time белгішесі пайда болады",
+    "Откройте меню браузера (⋮ или ≡)":"Браузер мәзірін ашыңыз (⋮ немесе ≡)",
+    "Выберите «Установить приложение» или «Добавить на главный экран»":"«Қосымшаны орнату» немесе «Басты экранға қосу» тармағын таңдаңыз",
+    "Подтвердите — иконка Bala Time появится на экране телефона":"Растаңыз — телефон экранында Bala Time белгішесі пайда болады",
+    "Понятно":"Түсінікті"
   };
   /* одинаковые на обоих языках (имена, термины, номера) */
   var SAME = ["Даму орталығы","Логопед","Дефектолог","АФК","Массаж","ЗПРР","УО","Развивашка","Асель","Нурлановна","Телефон","Bala Time","РУС","ҚАЗ"];
@@ -1200,6 +1277,48 @@ figcaption{font-size:13px;color:var(--muted);margin-top:12px;display:flex;justif
     if(w){ try{ w.opener=null; }catch(err){} } else { window.location.href=url; }
     ok.textContent=UI[currentLang].ok;
     ok.classList.add('show');
+  });
+
+  /* ============================================================
+     ПРИЛОЖЕНИЕ (PWA): регистрация и кнопка установки
+     ============================================================ */
+  var isApp = matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+  if (isApp) document.documentElement.classList.add('is-app');
+  if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)){
+    window.addEventListener('load', function(){ navigator.serviceWorker.register('sw.js').catch(function(){}); });
+  }
+  var deferred = null;
+  var ua = navigator.userAgent || '';
+  var isIOS = /iphone|ipad|ipod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  var inst = document.getElementById('install'), ihelp = document.getElementById('ihelp');
+  function dismissedRecently(){ try { return Date.now() - (+localStorage.getItem('bt-inst-later') || 0) < 1000*60*60*24*14; } catch(e){ return false; } }
+  function hideBanner(){ inst.classList.remove('show'); inst.setAttribute('aria-hidden','true'); document.body.classList.remove('inst-open'); }
+  function maybeShowBanner(){
+    if (isApp || dismissedRecently() || inst.classList.contains('show')) return;
+    if (window.innerWidth > 720 && !deferred) return;
+    if (!deferred && !isIOS) return;
+    if (window.pageYOffset < window.innerHeight * .6) return;
+    inst.classList.add('show'); inst.setAttribute('aria-hidden','false'); document.body.classList.add('inst-open');
+  }
+  window.addEventListener('scroll', maybeShowBanner, {passive:true});
+  window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferred = e; maybeShowBanner(); });
+  window.addEventListener('appinstalled', function(){ deferred = null; hideBanner(); document.documentElement.classList.add('is-app'); });
+  function openHelp(){ ihelp.setAttribute('data-os', isIOS ? 'ios' : 'other'); ihelp.classList.add('open'); ihelp.setAttribute('aria-hidden','false'); var b = ihelp.querySelector('[data-ihelp-close]'); setTimeout(function(){ b.focus(); }, 60); }
+  function closeHelp(){ ihelp.classList.remove('open'); ihelp.setAttribute('aria-hidden','true'); }
+  ihelp.addEventListener('click', function(e){ if (e.target === ihelp || e.target.closest('[data-ihelp-close]')) closeHelp(); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') closeHelp(); });
+  document.querySelectorAll('[data-install]').forEach(function(b){
+    b.addEventListener('click', function(){
+      hideBanner();
+      if (deferred){
+        deferred.prompt();
+        deferred.userChoice.finally(function(){ deferred = null; });
+      } else openHelp();
+    });
+  });
+  document.getElementById('instLater').addEventListener('click', function(){
+    try { localStorage.setItem('bt-inst-later', String(Date.now())); } catch(e){}
+    hideBanner();
   });
 
   /* стартовый язык: ссылка ?lang=kk, сохранённый выбор или язык телефона */
